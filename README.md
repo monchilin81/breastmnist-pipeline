@@ -1,0 +1,34 @@
+# BreastMNIST · de la imagen cruda a la decisión clínica
+
+Proyecto de laboratorio de **Procesamiento de Imagen Biomédica basado en IA** (4.º Ingeniería Biomédica, UFV, curso 2026-27).
+**Grupo 4:** Lucas Lausín Suárez, Candela Bordas de la Chica y Damián Vidal Castañer.
+
+Pipeline completo sobre BreastMNIST (MedMNIST v2: ecografía de mama, 1×28×28, binaria; train 546 · val 78 · test 156).
+Clase positiva = **maligno** (etiqueta 0 en MedMNIST → se invierten las etiquetas).
+
+## Estructura
+
+| Carpeta / archivo | Qué contiene |
+|---|---|
+| `00_check_entorno.py` | Comprueba el entorno y descarga BreastMNIST y los pesos de ResNet-18 |
+| `utils/utils_proyecto.py` | Módulo común obligatorio (Anexo I): semillas, métricas de segmentación, mapa de errores, VPP |
+| `src/` | Funciones del proyecto en `.py`, que importan los cuadernos |
+| `data/` | Cargadores de datos. Los datos descargados no se suben |
+| `notebooks/` | Un cuaderno por bloque (`B1_…` a `B6_…`). Cada uno lo edita solo su responsable |
+| `anotaciones/A`, `B`, `C` | Máscaras de las 15 imágenes gold de cada anotador (PNG 0/255), más `tiempos.csv` y `dudas.md` (Anexo II) |
+| `resultados/` | Tablas y figuras que se citan en la memoria |
+| `requirements.txt` · `entorno.txt` | Bibliotecas · versiones exactas (`pip freeze > entorno.txt`) |
+
+## Cómo ejecutarlo
+
+1. Crear un entorno con Python 3.11 o 3.12 e instalar `requirements.txt`.
+2. `python 00_check_entorno.py` (todo debe salir OK).
+3. Ejecutar los cuadernos en orden: B1 → B2 → B3 → B4 → B5 → B6. El B6 necesita el modelo fine-tuned que guarda el B2.
+
+## Reglas que cumple todo el código
+
+- `fijar_semilla(0)` en la primera celda; resultados aleatorios con 3 semillas (media ± desviación).
+- Las decisiones se toman con validación; el test se usa una sola vez, al final.
+- Línea base trivial en toda tabla de modelos.
+- Rutas relativas; figuras con ejes y unidades (en píxeles, indicando la rejilla, porque BreastMNIST no trae tamaño de píxel).
+- Ninguna métrica escrita a mano: todo se calcula en el código.

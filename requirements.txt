@@ -1,0 +1,20 @@
+# Bibliotecas del proyecto (Anexo V del enunciado v2).
+# Las versiones exactas con las que se ha ejecutado todo van en entorno.txt (pip freeze).
+# En Windows/Linux sin GPU, torch y torchvision se pueden instalar desde
+# https://download.pytorch.org/whl/cpu ; en Mac, tal cual.
+numpy
+scipy
+matplotlib
+pandas
+scikit-image
+scikit-learn
+opencv-contrib-python
+medmnist
+torch
+torchvision
+PyWavelets
+umap-learn
+segmentation-models-pytorch
+grad-cam
+jupyterlab
+ipykernel

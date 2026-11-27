@@ -1,0 +1,17 @@
+# Entornos y cachés
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Datos descargables (MedMNIST se descarga solo) y pesos de modelos: no se suben (enunciado v2, §11)
+data/medmnist/
+data/**/*.npz
+*.pt
+*.pth
+*.keras
+modelos/
+
+# Secretos
+.env*
