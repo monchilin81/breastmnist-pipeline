@@ -21,7 +21,11 @@ Clase positiva = **maligno** (etiqueta 0 en MedMNIST → se invierten las etique
 
 ## Cómo ejecutarlo
 
-1. Crear un entorno con Python 3.11 o 3.12 e instalar `requirements.txt`.
+1. Crear un entorno con **Python 3.11** e instalar las versiones exactas del proyecto:
+   - **macOS:** `pip install -r entorno.txt`
+   - **Windows:** `pip install -r entorno_windows.txt`
+   - Con uv: `uv venv -p 3.11 .venv` y después `uv pip install -r entorno.txt` (o `entorno_windows.txt`).
+   - `requirements.txt` es la lista de bibliotecas sin versiones: solo por si las otras dos fallan.
 2. `python 00_check_entorno.py` (todo debe salir OK).
 3. Ejecutar los cuadernos en orden: B1 → B2 → B3 → B4 → B5 → B6. El B6 necesita el modelo fine-tuned que guarda el B2.
 
