@@ -96,7 +96,8 @@ def congelar_bn(modelo):
 # ----------------------------------------------------------- Entrenamiento
 def pesos_clase(y):
     """Peso de cada clase inversamente proporcional a su frecuencia en train (N / (2 · N_c)):
-    con un 27 % de malignas, equivocarse en una maligna cuesta unas 1,9 veces más."""
+    con 147 malignas y 399 normales/benignas en train, los pesos son 1,86 y 0,68:
+    equivocarse en una maligna cuesta unas 2,7 veces más que en una normal/benigna."""
     n = np.bincount(y, minlength=2)
     return torch.tensor(len(y) / (2 * n), dtype=torch.float32)
 
