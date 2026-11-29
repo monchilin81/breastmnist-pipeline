@@ -1,0 +1,6 @@
+Estrategia,Accuracy,F1 macro,F1 maligno,F1 normal/benigno,Tiempo de entrenamiento (s),Parámetros entrenables,Época elegida
+Baseline trivial (siempre «normal/benigno»),0.731,0.422,0.000,0.844,0,0,—
+Desde cero,0.788 ± 0.052,0.760 ± 0.048,0.679 ± 0.052,0.841 ± 0.045,3.2 ± 1.7,"93,378",16.0 ± 12.4
+Transfer learning,0.793 ± 0.015,0.758 ± 0.014,0.667 ± 0.015,0.849 ± 0.013,11.0 ± 1.4,"1,026",25.7 ± 4.5
+Fine-tuning (layer4),0.874 ± 0.011,0.842 ± 0.013,0.770 ± 0.019,0.913 ± 0.008,8.8 ± 0.6,"8,394,754",8.0 ± 1.4
+Fine-tuning (layer3+layer4),0.874 ± 0.008,0.839 ± 0.010,0.765 ± 0.015,0.914 ± 0.006,9.6 ± 1.4,"10,494,466",5.7 ± 2.1

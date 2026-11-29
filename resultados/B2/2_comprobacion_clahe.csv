@@ -1,0 +1,3 @@
+modelo,F1 val sin CLAHE,F1 val con CLAHE,¿mejora clara?
+Desde cero,0.790 ± 0.036,0.794 ± 0.011,no
+Fine-tuning (layer4),0.878 ± 0.015,0.837 ± 0.023,no
