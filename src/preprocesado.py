@@ -147,6 +147,24 @@ def f1_cv(X_u8, y, semillas=(0, 1, 2), pliegues=3, n_pca=50):
     return res
 
 
+def separacion_clases(X_u8, y):
+    """Cuánto se parecen las intensidades de las dos clases.
+    - solape: intersección de los histogramas normalizados de píxeles (1 = idénticos, 0 = disjuntos).
+    - dif_medias: nivel de gris medio de normal/benigno menos el de maligno (0–255)."""
+    f = X_u8.reshape(len(X_u8), -1)
+    h1 = np.histogram(f[y == 1], 256, (0, 256))[0] / f[y == 1].size
+    h0 = np.histogram(f[y == 0], 256, (0, 256))[0] / f[y == 0].size
+    return {"solape": float(np.minimum(h1, h0).sum()),
+            "dif_medias": float(f[y == 0].mean() - f[y == 1].mean())}
+
+
+def ruido_estimado(X_u8):
+    """σ del ruido de cada imagen en niveles de gris (estimador robusto de Donoho con wavelets,
+    `skimage.restoration.estimate_sigma`)."""
+    from skimage.restoration import estimate_sigma
+    return np.array([estimate_sigma(im / 255.0) * 255 for im in X_u8])
+
+
 def mejora_clara(f1_con, f1_sin):
     """Regla de decisión (declarada en la memoria): se adopta el cambio solo si la media
     con él supera a la media sin él en más de una desviación típica de la referencia."""

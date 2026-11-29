@@ -1,0 +1,14 @@
+preprocesado,solape,dif_medias
+sin CLAHE,0.91,7.325
+"CLAHE clip 2, 2×2",0.943,5.126
+"CLAHE clip 2, 3×3",0.954,5.187
+"CLAHE clip 2, 4×4",0.961,4.658
+"CLAHE clip 8, 2×2",0.965,0.973
+"CLAHE clip 8, 3×3",0.962,3.111
+"CLAHE clip 8, 4×4",0.961,4.658
+"CLAHE clip 20, 2×2",0.963,-0.547
+"CLAHE clip 20, 3×3",0.962,1.514
+"CLAHE clip 20, 4×4",0.962,2.012
+"CLAHE clip 40, 2×2",0.964,-0.711
+"CLAHE clip 40, 3×3",0.961,0.524
+"CLAHE clip 40, 4×4",0.963,0.414

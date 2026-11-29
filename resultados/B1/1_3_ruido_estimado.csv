@@ -1,0 +1,5 @@
+imágenes,σ mediana,σ p90
+reales (sin ruido añadido),2.54,3.75
+con ruido gaussiano,23.35,25.78
+con ruido sal_pimienta,7.03,9.75
+con ruido speckle,14.18,22.2
