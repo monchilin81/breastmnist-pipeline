@@ -1,0 +1,5 @@
+paso,decisión,evidencia
+Normalización,"dividir entre 255 → [0, 1]; después, estandarizar con media y desviación de train",rango real 0–255 (uint8); media/desv. de train tras preprocesar = 0.3276 / 0.2057 (solo train)
+Realce de contraste (CLAHE),no,"F1 sin CLAHE 0.6737 ± 0.0440; mejor CLAHE (clip 2.0, 4×4) 0.6816 ± 0.0413"
+Filtro,ninguno,"F1 sin filtro 0.6737 ± 0.0440; mejor filtro (gaussiano) 0.6796 ± 0.0451; PSNR al filtrar imágenes limpias: media 28.5 dB, gaussiano 31.1 dB, mediana 30.2 dB"
+Volumen (cells3d),no aplica,cells3d retirado del trabajo (anuncio de Canvas del 26 nov)

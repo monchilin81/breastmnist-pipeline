@@ -1,0 +1,13 @@
+{
+ "normalizacion": "dividir entre 255 → [0, 1]; después, estandarizar con media y desviación de train",
+ "media_train": 0.3275805115699768,
+ "desv_train": 0.20573017001152039,
+ "clahe": false,
+ "clahe_clip": 2.0,
+ "clahe_tiles": [
+  4,
+  4
+ ],
+ "filtro": "ninguno",
+ "regla": "se adopta un cambio solo si su F1 macro medio (CV 3×3, train) supera al de referencia en más de 1 desviación"
+}

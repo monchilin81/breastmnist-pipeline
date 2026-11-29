@@ -1,0 +1,5 @@
+partición,imágenes,sujetos,malignas (positiva),normal/benigno,% malignas,dtype,tamaño (px),mín,máx,media,desv.
+train,546,no consta,147,399,26.9,uint8,28×28,0,255,83.5,52.5
+val,78,no consta,21,57,26.9,uint8,28×28,1,255,86.4,53.3
+test,156,no consta,42,114,26.9,uint8,28×28,0,254,85.7,51.9
+total,780,no consta,210,570,26.9,uint8,28×28,0,255,84.2,52.4
