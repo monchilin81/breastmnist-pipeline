@@ -15,7 +15,8 @@ Clase positiva = **maligno** (etiqueta 0 en MedMNIST → se invierten las etique
 | `src/` | Funciones del proyecto en `.py`, que importan los cuadernos |
 | `data/` | Cargadores de datos. Los datos descargados no se suben |
 | `notebooks/` | Un cuaderno por bloque (`B1_…` a `B6_…`). Cada uno lo edita solo su responsable |
-| `anotaciones/A`, `B`, `C` | Máscaras de las 15 imágenes gold de cada anotador (PNG 0/255), más `tiempos.csv` y `dudas.md` (Anexo II) |
+| `anotaciones/imagenes_gold/` | Las 15 imágenes gold del B3: `img_<i>.png`, 128 × 128 px, i = índice del split de test (lista en `src/gold.py`) |
+| `anotaciones/A`, `B`, `C` | Máscaras de las 15 imágenes gold de cada anotador (`img_<i>.png`, 128 × 128, PNG 0/255), más `tiempos.csv` y `dudas.md` (Anexo II) |
 | `resultados/` | Tablas y figuras que se citan en la memoria |
 | `requirements.txt` · `entorno.txt` | Bibliotecas · versiones exactas (`pip freeze > entorno.txt`) |
 
@@ -28,6 +29,7 @@ Clase positiva = **maligno** (etiqueta 0 en MedMNIST → se invierten las etique
    - `requirements.txt` es la lista de bibliotecas sin versiones: solo por si las otras dos fallan.
 2. `python 00_check_entorno.py` (todo debe salir OK).
 3. Ejecutar los cuadernos en orden: B1 → B2 → B3 → B4 → B5 → B6. El B6 necesita el modelo fine-tuned que guarda el B2.
+   El B3 usa la versión de 128 px de BreastMNIST (`size=128`, se descarga sola la primera vez) y las máscaras de `anotaciones/`; sin ellas se ejecuta igual, pero marca como provisional lo que depende del gold.
 
 ## Reglas que cumple todo el código
 

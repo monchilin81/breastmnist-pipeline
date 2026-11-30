@@ -1,4 +1,4 @@
-# 00_check_entorno.py — Anexo V del enunciado v2, con el dataset del Grupo 4.
+# 00_check_entorno.py — Anexo V del enunciado (v2, actualizado con la v5), con el dataset del Grupo 4.
 # Cambio respecto al Anexo: se quita la comprobación de cells3d porque el
 # volumen ya no forma parte del proyecto (anuncio de D. Álvarez en Canvas, 26 nov 2026).
 import importlib, sys
@@ -20,6 +20,8 @@ clase = getattr(medmnist, DATASET)
 for split in ["train", "val", "test"]:
     ds = clase(split=split, download=True)
     print(f"  OK  {DATASET} {split:<5} {ds.imgs.shape}")
+clase(split="test", size=128, download=True); print("  OK  versión 128 px (Bloque 3)")
+clase(split="train", size=128, download=True); print("  OK  versión 128 px, train (silver del Bloque 3)")
 
 import torch, torchvision
 torchvision.models.resnet18(weights="IMAGENET1K_V1")
