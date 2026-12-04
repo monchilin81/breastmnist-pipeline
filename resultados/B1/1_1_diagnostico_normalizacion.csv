@@ -1,0 +1,4 @@
+partición,n,dtype,mín,máx,media_global,desv_global,pix_total,pix_a_0,pix_a_255,pct_pix_0,pct_pix_255,pct_img_con_0,brillo_img_min,brillo_img_p5,brillo_img_mediana,brillo_img_p95,brillo_img_max,brillo_img_mediana_maligno,brillo_img_mediana_benigno,contraste_img_p5,contraste_img_p95,f1_global_media,f1_global_desv,f1_por_imagen_media,f1_por_imagen_desv
+train,546,uint8,0,255,83.5,52.5,428064,74,3,0.02,0.0,0.5,30.1,47.8,82.5,119.1,169.8,78.0,84.9,29.0,63.5,0.6737,0.044,0.6811,0.04
+val,78,uint8,1,255,86.4,53.3,61152,0,1,0.0,0.0,0.0,34.8,50.6,88.2,120.7,123.9,89.4,87.9,30.1,62.6,,,,
+test,156,uint8,0,254,85.7,51.9,122304,33,0,0.03,0.0,0.6,29.4,49.1,86.6,121.4,138.5,78.8,88.7,28.4,61.6,,,,

@@ -1,0 +1,49 @@
+ruido,filtro,kernel,sigma,psnr_media,psnr_desv
+gaussiano,"gaussiano 3×3, σ 0.5",3,0.5,23.94,0.06
+gaussiano,"gaussiano 3×3, σ 0.8",3,0.8,26.35,0.06
+gaussiano,"gaussiano 3×3, σ 1.0",3,1.0,26.32,0.05
+gaussiano,"gaussiano 3×3, σ 1.2",3,1.2,26.19,0.05
+gaussiano,"gaussiano 3×3, σ 1.5",3,1.5,26.05,0.05
+gaussiano,"gaussiano 5×5, σ 0.5",5,0.5,23.94,0.06
+gaussiano,"gaussiano 5×5, σ 0.8",5,0.8,26.49,0.05
+gaussiano,"gaussiano 5×5, σ 1.0",5,1.0,26.34,0.04
+gaussiano,"gaussiano 5×5, σ 1.2",5,1.2,25.95,0.04
+gaussiano,"gaussiano 5×5, σ 1.5",5,1.5,25.44,0.03
+gaussiano,media 5×5,5,,24.26,0.02
+gaussiano,mediana 5×5,5,,24.52,0.01
+sal_pimienta,"gaussiano 3×3, σ 0.5",3,0.5,21.65,0.22
+sal_pimienta,"gaussiano 3×3, σ 0.8",3,0.8,24.55,0.19
+sal_pimienta,"gaussiano 3×3, σ 1.0",3,1.0,24.7,0.18
+sal_pimienta,"gaussiano 3×3, σ 1.2",3,1.2,24.67,0.18
+sal_pimienta,"gaussiano 3×3, σ 1.5",3,1.5,24.59,0.17
+sal_pimienta,"gaussiano 5×5, σ 0.5",5,0.5,21.65,0.22
+sal_pimienta,"gaussiano 5×5, σ 0.8",5,0.8,24.83,0.19
+sal_pimienta,"gaussiano 5×5, σ 1.0",5,1.0,25.05,0.16
+sal_pimienta,"gaussiano 5×5, σ 1.2",5,1.2,24.93,0.14
+sal_pimienta,"gaussiano 5×5, σ 1.5",5,1.5,24.62,0.11
+sal_pimienta,media 5×5,5,,23.69,0.09
+sal_pimienta,mediana 5×5,5,,26.03,0.01
+sin_ruido,"gaussiano 3×3, σ 0.5",3,0.5,37.72,0.0
+sin_ruido,"gaussiano 3×3, σ 0.8",3,0.8,31.1,0.0
+sin_ruido,"gaussiano 3×3, σ 1.0",3,1.0,30.02,0.0
+sin_ruido,"gaussiano 3×3, σ 1.2",3,1.2,29.48,0.0
+sin_ruido,"gaussiano 3×3, σ 1.5",3,1.5,29.07,0.0
+sin_ruido,"gaussiano 5×5, σ 0.5",5,0.5,37.72,0.0
+sin_ruido,"gaussiano 5×5, σ 0.8",5,0.8,30.36,0.0
+sin_ruido,"gaussiano 5×5, σ 1.0",5,1.0,28.64,0.0
+sin_ruido,"gaussiano 5×5, σ 1.2",5,1.2,27.53,0.0
+sin_ruido,"gaussiano 5×5, σ 1.5",5,1.5,26.58,0.0
+sin_ruido,media 5×5,5,,24.99,0.0
+sin_ruido,mediana 5×5,5,,26.24,0.0
+speckle,"gaussiano 3×3, σ 0.5",3,0.5,25.05,0.06
+speckle,"gaussiano 3×3, σ 0.8",3,0.8,27.17,0.03
+speckle,"gaussiano 3×3, σ 1.0",3,1.0,27.04,0.02
+speckle,"gaussiano 3×3, σ 1.2",3,1.2,26.86,0.02
+speckle,"gaussiano 3×3, σ 1.5",3,1.5,26.68,0.02
+speckle,"gaussiano 5×5, σ 0.5",5,0.5,25.05,0.06
+speckle,"gaussiano 5×5, σ 0.8",5,0.8,27.24,0.02
+speckle,"gaussiano 5×5, σ 1.0",5,1.0,26.9,0.02
+speckle,"gaussiano 5×5, σ 1.2",5,1.2,26.4,0.02
+speckle,"gaussiano 5×5, σ 1.5",5,1.5,25.8,0.01
+speckle,media 5×5,5,,24.53,0.0
+speckle,mediana 5×5,5,,24.67,0.01
