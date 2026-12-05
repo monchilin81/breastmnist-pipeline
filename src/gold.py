@@ -14,6 +14,7 @@ Las gold nunca entran en entrenamiento: solo sirven para evaluar.
 import cv2
 import numpy as np
 import pandas as pd
+from scipy import ndimage as ndi
 
 TAM = 128
 N_GOLD = 15
@@ -71,16 +72,27 @@ def leer_mascara(ruta, tam=TAM):
     return m >= 128, intermedios
 
 
-def cargar_anotaciones(carpeta_anot, indices=INDICES_GOLD):
+def rellenar_huecos(m):
+    """Pinta como lesión los píxeles de fondo completamente rodeados por la máscara (huecos interiores).
+    La regla de anotación es «lesión completa y rellena»: un hueco es un punto que se quedó sin pintar,
+    no un desacuerdo sobre dónde está la lesión, y sin rellenarlo bajaría el Dice entre anotadores.
+    Lo que toca el borde de la imagen o el exterior de la máscara no cambia. Los PNG no se modifican."""
+    return ndi.binary_fill_holes(m)
+
+
+def cargar_anotaciones(carpeta_anot, indices=INDICES_GOLD, rellenar=True):
     """{letra: array (15, 128, 128) bool}, en el orden de `indices`, y una tabla de control
-    (área y fracción de grises intermedios de cada máscara)."""
+    (área, huecos rellenados y fracción de grises intermedios de cada máscara).
+    Con `rellenar=True` (lo que usa el proyecto) se rellenan los huecos interiores igual para A, B y C."""
     anot, filas = {}, []
     for a in ANOTADORES:
         ms = []
         for i in indices:
             m, inter = leer_mascara(carpeta_anot / a / f"{nombre(i)}.png")
-            ms.append(m)
-            filas.append({"anotador": a, "imagen": nombre(i), "area_px": int(m.sum()),
+            relleno = rellenar_huecos(m) if rellenar else m
+            ms.append(relleno)
+            filas.append({"anotador": a, "imagen": nombre(i), "area_px": int(relleno.sum()),
+                          "huecos_rellenados_px": int(relleno.sum() - m.sum()),
                           "grises_intermedios": round(inter, 4)})
         anot[a] = np.stack(ms)
     return anot, pd.DataFrame(filas)
