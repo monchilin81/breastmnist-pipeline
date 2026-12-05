@@ -1,0 +1,11 @@
+{
+ "metodo": "Snake (contorno activo)",
+ "parametros": {
+  "sigma": 3.0,
+  "inicio": "centro40",
+  "iteraciones": 100
+ },
+ "provisional": false,
+ "criterio": "mayor Dice medio frente al consenso en las 15 gold; empate (diferencia ≤ máx(error típico emparejado, 0,01)) → menor HD95 medio",
+ "motivo": "«Snake (contorno activo)» tiene el mayor Dice medio (0.500) y supera al segundo («Watershed (marcadores por distancia)», 0.450) en 0.050, más que el error típico emparejado (0.042) y que el mínimo relevante (0.01)."
+}

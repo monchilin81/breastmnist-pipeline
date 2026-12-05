@@ -1,0 +1,5 @@
+metodo,dice_media,dice_desv,iou_media,iou_desv,hausdorff_media,hausdorff_desv,hd95_media,hd95_desv,sensibilidad_media,sensibilidad_desv,especificidad_media,especificidad_desv,fp_px_media,fn_px_media,vacias,n
+Otsu,0.3938,0.1814,0.2616,0.1472,65.0962,21.527,58.559,20.5382,0.8027,0.2335,0.5013,0.1254,6690.4667,485.9333,0,15
+Watershed (marcadores por distancia),0.4498,0.2496,0.3239,0.2127,52.8368,24.0473,48.4004,23.6399,0.5871,0.2901,0.7346,0.2074,3575.0,1098.4,0,15
+Snake (contorno activo),0.4996,0.2164,0.3601,0.1915,35.2812,14.0014,33.019,13.6306,0.5981,0.2186,0.8325,0.0692,2302.8,1130.6,0,15
+k-means,0.3871,0.1797,0.256,0.1455,65.0607,21.5525,59.3355,20.6128,0.7849,0.2364,0.5017,0.1283,6676.2667,530.2667,0,15

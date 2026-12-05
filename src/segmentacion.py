@@ -92,6 +92,16 @@ def circulo_inicial(radio, centro=None, n=200, forma=(TAM, TAM)):
     return np.clip(c, 0, np.array(forma) - 1)
 
 
+def circulo_fijo(radio=40, forma=(TAM, TAM)):
+    """Línea base trivial del B3: el mismo círculo relleno de `radio` px en el centro, para TODAS las imágenes
+    (no mira la imagen). Sirve para saber cuánto Dice se consigue solo con «la lesión suele estar en el centro».
+    Por defecto, radio 40 px: el círculo inicial del snake elegido en 3.2 («centro40»)."""
+    m = np.zeros(forma, bool)
+    rr, cc = draw.disk(((forma[0] - 1) / 2, (forma[1] - 1) / 2), radio, shape=forma)
+    m[rr, cc] = True
+    return m
+
+
 def inicio_snake(img, inicio):
     """Cómo se coloca el círculo inicial del snake (el enunciado pide explicarlo; el snake tiene que
     empezar ALREDEDOR de la estructura):

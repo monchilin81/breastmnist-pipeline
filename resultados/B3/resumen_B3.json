@@ -1,0 +1,37 @@
+{
+ "hay_gold": true,
+ "metodo_silver": "Snake (contorno activo)",
+ "provisional": false,
+ "mejor_modelo": "U-Net",
+ "morfologia_recomendada": "sin morfología",
+ "n_silver_entrenamiento": 450,
+ "n_silver_validacion": 50,
+ "indices_gold_test": [
+  0,
+  6,
+  7,
+  10,
+  11,
+  13,
+  15,
+  20,
+  23,
+  24,
+  26,
+  35,
+  38,
+  40,
+  42
+ ],
+ "unet_dice_val_vs_silver": [
+  0.947,
+  0.9436,
+  0.9479
+ ],
+ "unet_dice_gold_vs_maestro": [
+  0.9375,
+  0.9336,
+  0.9419
+ ],
+ "tiempo_min": 6.9
+}

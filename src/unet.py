@@ -36,7 +36,7 @@ class UNet(nn.Module):
     cuello de 256 filtros; decodificador simétrico con convolución transpuesta 2×2 y concatenación
     de la salida del mismo nivel del codificador (las «conexiones de salto», que devuelven el detalle
     fino del borde que se pierde al reducir). Salida: 1 canal de logits (lesión / fondo).
-    Se usa una red pequeña (≈ 1,9 M de parámetros) porque solo hay ~150 imágenes de entrenamiento."""
+    Se usa una red pequeña (≈ 1,9 M de parámetros) porque solo hay 450 imágenes de entrenamiento (silver)."""
 
     def __init__(self, base=16, niveles=4):
         super().__init__()

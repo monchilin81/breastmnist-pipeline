@@ -1,0 +1,5 @@
+,Otsu,Watershed (marcadores por distancia),Snake (contorno activo),k-means
+Otsu,1.0,0.698,0.683,0.765
+Watershed (marcadores por distancia),0.698,1.0,0.622,0.614
+Snake (contorno activo),0.683,0.622,1.0,0.526
+k-means,0.765,0.614,0.526,1.0

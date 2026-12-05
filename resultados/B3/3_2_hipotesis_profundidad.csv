@@ -1,0 +1,5 @@
+método,Dice sin,Dice con compensación,mejora media,error típico,¿mejora clara?
+Otsu,0.394 ± 0.181,0.458 ± 0.203,0.064,0.058,sí
+Watershed (marcadores por distancia),0.450 ± 0.250,0.578 ± 0.244,0.128,0.066,sí
+Snake (contorno activo),0.500 ± 0.216,0.494 ± 0.225,-0.006,0.007,no
+k-means,0.387 ± 0.180,0.525 ± 0.177,0.138,0.045,sí

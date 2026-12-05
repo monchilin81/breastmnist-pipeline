@@ -1,0 +1,7 @@
+máscaras,Dice con el círculo fijo,"desv. del centroide (fila, col), px",área (px²)
+Consenso (gold),0.486 ± 0.197,"14.6, 13.4",2986 ± 1173
+Silver (500 de train),0.887 ± 0.043,"2.5, 2.4",4284 ± 471
+Maestro «Snake (contorno activo)» en las gold,0.884 ± 0.040,"2.8, 1.9",4158 ± 368
+U-Net semilla 0 en las gold,0.899 ± 0.029,"2.5, 1.3",4236 ± 315
+U-Net semilla 1 en las gold,0.902 ± 0.026,"2.3, 1.4",4253 ± 277
+U-Net semilla 2 en las gold,0.902 ± 0.027,"2.1, 1.4",4271 ± 332
