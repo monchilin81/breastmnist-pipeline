@@ -1,0 +1,33 @@
+{
+ "mejor_representacion": "R3 — ResNet-18 ImageNet",
+ "mejor_clasificador": "SVM",
+ "hiperparametros_por_semilla": {
+  "0": {
+   "clf__C": 10,
+   "clf__class_weight": null
+  },
+  "1": {
+   "clf__C": 10,
+   "clf__class_weight": null
+  },
+  "2": {
+   "clf__C": 1,
+   "clf__class_weight": "balanced"
+  }
+ },
+ "f1_macro_cv": 0.7932326149300174,
+ "auc_cv": 0.863833624327077,
+ "f1_macro_test": [
+  0.7903,
+  0.7903,
+  0.7647
+ ],
+ "auc_test": [
+  0.8828,
+  0.8828,
+  0.8592
+ ],
+ "como_reconstruirlo": "ca.crear_modelo(rep, clf, semilla, **hiperparametros).fit(F_train, y_train); F = ca.rep_R1(X01, media, desv) | ca.descriptores_sift(X_u8).reshape(N, -1) | ca.embeddings(ca.extractor_resnet(True), X01)",
+ "particion": "StratifiedKFold(5, shuffle=True, random_state=semilla) sobre train; sin identificador de paciente",
+ "tiempo_min": 9.1
+}

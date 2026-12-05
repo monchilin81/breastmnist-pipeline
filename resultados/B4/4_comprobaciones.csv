@@ -1,0 +1,5 @@
+Opción probada,Clasificador,"F1 macro (CV, 3 semillas)",Opción adoptada,F1 macro adoptada,Diferencia de medias,¿Mejora clara (> 1 desv.)?
+R1 sin PCA (784 píxeles),SVM,0.717 ± 0.036,R1 — píxeles + PCA,0.709 ± 0.043,0.008,no
+R1 sin PCA (784 píxeles),Random Forest,0.713 ± 0.044,R1 — píxeles + PCA,0.712 ± 0.043,0.001,no
+"R3 (entrada 128 px, como el B2)",SVM,0.760 ± 0.051,R3 — ResNet-18 ImageNet,0.793 ± 0.045,-0.034,no
+"R3 (entrada 128 px, como el B2)",Random Forest,0.749 ± 0.050,R3 — ResNet-18 ImageNet,0.770 ± 0.042,-0.021,no
