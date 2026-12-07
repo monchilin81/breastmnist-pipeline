@@ -1,0 +1,11 @@
+metodo,parametro,optimo_psnr,psnr_en_optimo,ssim_en_optimo_psnr,optimo_ssim,ssim_en_optimo,psnr_en_optimo_ssim,ruido
+Gaussiano,σ (px),1.0,27.4882,0.7535,1.0,0.7535,27.4882,gaussiano
+Mediana,ventana (px),3.0,25.9243,0.6679,3.0,0.6679,25.9243,gaussiano
+TV (variación total),peso,0.1,27.236,0.7377,0.1,0.7377,27.236,gaussiano
+Wavelet,σ del umbral,0.1,28.0466,0.7862,0.1,0.7862,28.0466,gaussiano
+NL-means,h / σ estimada,0.6,27.4615,0.74,0.6,0.74,27.4615,gaussiano
+Gaussiano,σ (px),1.0,28.0646,0.8292,0.75,0.8345,27.9372,speckle
+Mediana,ventana (px),3.0,26.5292,0.7811,3.0,0.7811,26.5292,speckle
+TV (variación total),peso,0.1,27.3995,0.7705,0.05,0.7862,26.6353,speckle
+Wavelet,σ del umbral,0.1,28.0048,0.8295,0.1,0.8295,28.0048,speckle
+NL-means,h / σ estimada,1.6,25.5915,0.7005,1.0,0.7185,24.4348,speckle

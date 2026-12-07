@@ -1,0 +1,6 @@
+método,óptimo por PSNR,PSNR en el óptimo PSNR,óptimo por SSIM,óptimo visual,PSNR en el óptimo visual,SSIM en el óptimo visual,por qué
+Gaussiano,1.0,28.065,0.75,0.75,27.937,0.834,quita casi todo el grano y el borde de la lesión sigue nítido. Con σ = 1 el borde y las estructuras finas del interior de la lesión ya se ablandan
+Mediana,3.0,26.529,3.0,3.0,26.529,0.781,"con 3 queda algo de grano, pero el borde de la lesión y las líneas finas de su interior se conservan. Con 5 el tejido se convierte en manchas, con aspecto de cera, y esas líneas desaparecen. Con 7 la imagen ya se emborrona"
+TV (variación total),0.1,27.399,0.05,0.05,26.635,0.786,"con 0,1 la imagen se queda en mesetas planas («acuarela») y se pierde la textura del tejido. Con 0,05 queda algo de grano, pero el borde y la textura se conservan"
+Wavelet,0.1,28.005,0.1,0.075,26.27,0.789,"con 0,05 queda casi todo el grano. Con 0,075 el grano casi desaparece y el borde de la lesión sigue nítido. Con 0,1 el borde se ablanda y la imagen toma aspecto de cera. Sin cycle spinning, desde 0,1 aparecen bloques cuadrados"
+NL-means,1.6,25.592,1.0,1.3,25.263,0.716,"con h menor queda un grano a parches muy visible. Con 1,3 el fondo queda limpio y el borde y el punto brillante siguen. Con 1,6 la imagen empieza a verse lavada, como de cera"

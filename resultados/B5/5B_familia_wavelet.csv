@@ -1,0 +1,7 @@
+familia,psnr_media,ssim_media,ruido
+db1,26.466,0.71,gaussiano
+db2,26.868,0.728,gaussiano
+sym4,25.209,0.647,gaussiano
+db1,26.268,0.737,speckle
+db2,26.957,0.782,speckle
+sym4,25.858,0.775,speckle

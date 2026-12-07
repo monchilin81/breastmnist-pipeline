@@ -1,0 +1,24 @@
+{
+ "iteraciones_gan": 3000,
+ "n_aumento": 147,
+ "clasificador": "R3 — ResNet-18 ImageNet + SVM",
+ "utilidad_f1_macro": {
+  "Base (solo reales)": "0.782 ± 0.012",
+  "Aumento clásico": "0.771 ± 0.019",
+  "Aumento sintético (GAN)": "0.768 ± 0.025"
+ },
+ "utilidad_sensibilidad": {
+  "Base (solo reales)": "0.587 ± 0.022",
+  "Aumento clásico": "0.603 ± 0.030",
+  "Aumento sintético (GAN)": "0.587 ± 0.030"
+ },
+ "memorizacion_mediana_sint": 3.188894624708268,
+ "memorizacion_mediana_val": 3.1945094885191985,
+ "denoising_mejor_speckle": [
+  "Gaussiano",
+  1.0,
+  28.064555554714143
+ ],
+ "ruido_real_sigma_mediana": 0.008422101498693598,
+ "tiempo_min": 18.9
+}
