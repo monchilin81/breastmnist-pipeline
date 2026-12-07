@@ -3,7 +3,7 @@
 ## 1. Identificación
 - Nombre del sistema: clasificador de malignidad en ecografía de mama (ResNet-18 fine-tuned) · Versión: 1 (proyecto)
 - Grupo / autores: Grupo 4 — Lucas Lausín Suárez, Candela Bordas de la Chica, Damián Vidal Castañer
-- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de 9cd578c (se actualiza con el commit del B6)
+- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de f3f02e5 (se actualiza con el commit del B6)
 
 ## 2. Uso previsto
 - 2.1 Qué hace: da la probabilidad de que una ecografía de mama de 28 × 28 px muestre una lesión maligna.
@@ -20,25 +20,25 @@
 - Partición: por imagen (la oficial de MedMNIST). Hay 54 imágenes de test con una casi gemela en train (6.3)
 
 ## 4. Rendimiento
-- Métrica primaria: F1 macro en test, umbral 0,5: 0,851 (modelo desplegado, semilla 0; 0,838 ± 0,011 con 3 semillas en el B2)
-- Con el umbral clínico (0,113, fijado en validación para priorizar no dejar escapar cánceres): sensibilidad 0,857 (IC 95 % 0,72–0,93), especificidad 0,737
+- Métrica primaria: F1 macro en test, umbral 0,5: 0,823 (modelo desplegado, semilla 2; 0,838 ± 0,011 con 3 semillas en el B2)
+- Con el umbral clínico (0,194, fijado en validación para priorizar no dejar escapar cánceres): sensibilidad 0,857 (IC 95 % 0,72–0,93), especificidad 0,781
 - Condición: test oficial (156 imágenes, 42 malignas), evaluado una vez. Umbral elegido con las 78 de validación
 - Prevalencia del dataset: 26,9% · Prevalencia real estimada: 6–7 por 1000 mujeres cribadas (cifra de clase), y 4,67 por 1000 como comparación (media española 2023)
-- VPP a la prevalencia real: 1,9%–2,2% · VPN 0,9988 (comparación 2023: fuente, informe ADSP Murcia 2026 con datos de la Red de Programas de Cribado de Cáncer)
+- VPP a la prevalencia real: 2,3%–2,7% · VPN 0,9989 (comparación 2023: fuente, informe ADSP Murcia 2026 con datos de la Red de Programas de Cribado de Cáncer)
 - Rendimiento por subgrupo: imposible, porque BreastMNIST no trae metadatos (6.3)
 
 ## 5. Robustez (6.2)
-- Degradación a la que es más frágil: resolución y desenfoque
-- Caída de F1 con esa degradación: de 0,851 a 0,212 (con resolución a 5 px de lado)
-- Nivel de degradación a partir del cual NO debe usarse: resolución desde 26 px de lado (último nivel aceptable: 28 px de lado) y desenfoque desde σ = 0,5 px (último nivel aceptable: σ = 0,25 px) (primer nivel con caída de F1 > 0,05)
-- Ruido: el límite está entre σ = 0,01 y σ = 0,015, es decir, 1,0 a 1,5 veces el ruido real medido en el B1 (σ ≈ 0,010)
+- Degradación a la que es más frágil: speckle (multiplicativo)
+- Caída de F1 con esa degradación: de 0,823 a 0,426 (con speckle (multiplicativo) a σ = 0,4)
+- Nivel de degradación a partir del cual NO debe usarse: speckle (multiplicativo) desde σ = 0,075 (último nivel aceptable: σ = 0,05) (primer nivel con caída de F1 > 0,05)
+- Ruido: el límite está entre σ = 0,02 y σ = 0,04, es decir, 2,0 a 4,0 veces el ruido real medido en el B1 (σ ≈ 0,010)
 
 ## 6. Limitaciones conocidas (medidas por el grupo)
-- L1: frágil frente a resolución y desenfoque: F1 de 0,851 a 0,212. En ese nivel llama maligna al 100% de las imágenes (sin degradar, al 26%). Con las otras dos semillas la caída máxima con esa degradación es 0,575 y 0,288: la robustez depende del modelo concreto. Evidencia: B6, figuras 6_2_curvas_degradacion y 6_2_tres_modelos.
-- L2: la partición es por imagen y 54 de las 156 imágenes del test tienen una casi gemela en train, así que no podemos asegurar que el test mida pacientes nuevos. F1 macro con casi gemela frente a sin ella: 0,816 frente a 0,861 con el umbral 0,5, y 0,852 frente a 0,689 con el clínico: la diferencia cambia de signo según el umbral, así que no es concluyente. Con solo 9 malignas en ese grupo, es orientativo. Evidencia: B4 (auditoría de casi duplicados) y B6, tabla 6_3.
+- L1: frágil frente a speckle (multiplicativo): F1 de 0,823 a 0,426. En ese nivel llama maligna al 5% de las imágenes (sin degradar, al 28%). Con las otras dos semillas la caída máxima con esa degradación es 0,438 y 0,417: la robustez depende del modelo concreto. Evidencia: B6, figuras 6_2_curvas_degradacion y 6_2_tres_modelos.
+- L2: la partición es por imagen y 54 de las 156 imágenes del test tienen una casi gemela en train, así que no podemos asegurar que el test mida pacientes nuevos. F1 macro con casi gemela frente a sin ella: 0,816 frente a 0,821 con el umbral 0,5, y 0,772 frente a 0,765 con el clínico: la diferencia cambia de signo según el umbral, así que no es concluyente. Con solo 9 malignas en ese grupo, es orientativo. Evidencia: B4 (auditoría de casi duplicados) y B6, tabla 6_3.
 - L3: con el umbral fijado en validación (sensibilidad 0,90), en test se quedan 6 malignas sin detectar de 42 (sensibilidad 0,86). Evidencia: B6, tabla 6_4_umbrales.
-- L4: no cumple a la vez alta sensibilidad y pocas rellamadas. Si el modelo decidiera solo, a 6 por 1000 rellamaría por falsa alarma al 26 % de las mujeres cribadas, frente al 3 % que se exige a un cribado de calidad, y el VPP sería del 1,9%. Con el umbral que busca el 3 % (especificidad ≥ 0,97 en validación) las falsas rellamadas bajan al 7 % en test, pero se escapan 11 malignas de 42 en vez de 6. Por eso solo puede usarse como apoyo al radiólogo. Evidencia: B6, tablas 6_4_umbrales y 6_4_vpp_prevalencia.
-- Qué haría falta para corregirlas (fuera del alcance de un proyecto de clase): un modelo mejor, entrenado con imágenes a su resolución original y no a 28 px (L1), con más datos, identificador de paciente y varios centros y equipos (L2 y L4), y validado de forma prospectiva en el hospital antes de usarlo.
+- L4: no cumple a la vez alta sensibilidad y pocas rellamadas. Si el modelo decidiera solo, a 6 por 1000 rellamaría por falsa alarma al 22 % de las mujeres cribadas, frente al 3 % que se exige a un cribado de calidad, y el VPP sería del 2,3%. Con el umbral que busca el 3 % (especificidad ≥ 0,97 en validación) las falsas rellamadas bajan al 9 % en test, pero se escapan 11 malignas de 42 en vez de 6. Por eso solo puede usarse como apoyo al radiólogo. Evidencia: B6, tablas 6_4_umbrales y 6_4_vpp_prevalencia.
+- Qué haría falta para corregirlas (fuera del alcance de un proyecto de clase): un modelo mejor, entrenado con imágenes a su resolución original y no a 28 px y con aumento de datos de ruido, speckle y desenfoque (L1), con más datos, identificador de paciente y varios centros y equipos (L2 y L4), y validado de forma prospectiva en el hospital antes de usarlo.
 
 ## 7. Riesgos clínicos
 - Falso negativo: un cáncer sin detectar, retraso diagnóstico y peor pronóstico.
