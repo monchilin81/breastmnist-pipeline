@@ -1,0 +1,19 @@
+degradacion,F1 sin degradar,peor F1,nivel del peor,caída máxima,último nivel aceptable,primer nivel con caída > tolerancia,modelo
+Ruido gaussiano,0.851,0.479,0.14,0.372,0.02,0.04,semilla 0
+Speckle (multiplicativo),0.851,0.414,0.4,0.438,0.075,0.1,semilla 0
+Gamma (contraste) (γ < 1),0.851,0.798,0.33,0.053,0.4,0.33,semilla 0
+Gamma (contraste) (γ > 1),0.851,0.648,3.0,0.203,1.3,1.6,semilla 0
+Resolución,0.851,0.212,5.0,0.639,28.0,26.0,semilla 0
+Desenfoque,0.851,0.212,2.0,0.639,0.25,0.5,semilla 0
+Ruido gaussiano,0.839,0.422,0.2,0.417,0.015,0.02,semilla 1
+Speckle (multiplicativo),0.839,0.422,0.4,0.417,0.05,0.075,semilla 1
+Gamma (contraste) (γ < 1),0.839,0.619,0.33,0.22,0.63,0.5,semilla 1
+Gamma (contraste) (γ > 1),0.839,0.656,3.0,0.184,1.6,2.0,semilla 1
+Resolución,0.839,0.264,5.0,0.575,28.0,26.0,semilla 1
+Desenfoque,0.839,0.241,2.0,0.598,0.25,0.5,semilla 1
+Ruido gaussiano,0.823,0.488,0.2,0.335,0.02,0.04,semilla 2
+Speckle (multiplicativo),0.823,0.436,0.4,0.387,0.025,0.05,semilla 2
+Gamma (contraste) (γ < 1),0.823,0.684,0.33,0.139,0.5,0.4,semilla 2
+Gamma (contraste) (γ > 1),0.823,0.741,3.0,0.083,2.0,2.5,semilla 2
+Resolución,0.823,0.536,9.0,0.288,28.0,26.0,semilla 2
+Desenfoque,0.823,0.57,1.5,0.254,0.25,0.5,semilla 2

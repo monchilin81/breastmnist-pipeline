@@ -1,0 +1,78 @@
+{
+ "modelo_B2": {
+  "variante": "Fine-tuning (layer4)",
+  "n_bloques": 1,
+  "semilla": 0,
+  "f1_macro_val": 0.9172852598091199,
+  "f1_macro_test": 0.8511134676564157,
+  "entrada": "128×128, gris repetido a 3 canales, normalización ImageNet (src/cnn.py: tensores_resnet)",
+  "cargar": "m = cnn.crear_resnet(n_bloques); m.load_state_dict(torch.load('modelos/B2_finetuning.pt'))"
+ },
+ "umbral_clinico": 0.11261945217847824,
+ "umbral_especificidad_097": 0.7115350961685181,
+ "umbral_youden": 0.5057604908943176,
+ "test_umbral_05": {
+  "umbral": 0.5,
+  "sensibilidad": 0.7619047619047619,
+  "especificidad": 0.9298245614035088,
+  "vpp_dataset": 0.8,
+  "f1_macro": 0.8511134676564157,
+  "VP": 32,
+  "FN": 10,
+  "VN": 106,
+  "FP": 8
+ },
+ "test_umbral_clinico": {
+  "umbral": 0.11261945217847824,
+  "sensibilidad": 0.8571428571428571,
+  "especificidad": 0.7368421052631579,
+  "vpp_dataset": 0.5454545454545454,
+  "f1_macro": 0.7450980392156863,
+  "VP": 36,
+  "FN": 6,
+  "VN": 84,
+  "FP": 30
+ },
+ "test_umbral_especificidad_097": {
+  "umbral": 0.7115350961685181,
+  "sensibilidad": 0.7380952380952381,
+  "especificidad": 0.9298245614035088,
+  "vpp_dataset": 0.7948717948717948,
+  "f1_macro": 0.8415905082571749,
+  "VP": 31,
+  "FN": 11,
+  "VN": 106,
+  "FP": 8
+ },
+ "falsas_rellamadas_pct_6_por_mil": {
+  "clinico": 26.157894736842106,
+  "especificidad_097": 6.9754385964912275
+ },
+ "vpp_6_7_por_mil": [
+  0.019281727462366803,
+  0.022445363260484345
+ ],
+ "vpn_6_por_mil": 0.9988310809425178,
+ "degradacion_mas_fragil": [
+  {
+   "degradacion": "Resolución",
+   "F1 sin degradar": 0.8511134676564157,
+   "peor F1": 0.21212121212121213,
+   "nivel del peor": 5.0,
+   "caída máxima": 0.6389922555352036,
+   "último nivel aceptable": 28.0,
+   "primer nivel con caída > tolerancia": 26.0
+  },
+  {
+   "degradacion": "Desenfoque",
+   "F1 sin degradar": 0.8511134676564157,
+   "peor F1": 0.21212121212121213,
+   "nivel del peor": 2.0,
+   "caída máxima": 0.6389922555352036,
+   "último nivel aceptable": 0.25,
+   "primer nivel con caída > tolerancia": 0.5
+  }
+ ],
+ "casi_gemelas_test": 54,
+ "tiempo_min": 1.624941615263621
+}

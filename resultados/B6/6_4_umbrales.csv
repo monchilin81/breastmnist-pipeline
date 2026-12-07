@@ -1,0 +1,9 @@
+umbral,valor,partición,sensibilidad (IC 95 %),especificidad (IC 95 %),F1 macro,VP,FN,VN,FP
+"Por defecto (0,5)",0.5,val,0.857 (0.65–0.95),0.965 (0.88–0.99),0.917,18,3,55,2
+"Por defecto (0,5)",0.5,test,0.762 (0.61–0.87),0.930 (0.87–0.96),0.851,32,10,106,8
+"Clínico: el más alto con sensibilidad ≥ 0,90 en val",0.1126,val,0.905 (0.71–0.97),0.789 (0.67–0.88),0.798,19,2,45,12
+"Clínico: el más alto con sensibilidad ≥ 0,90 en val",0.1126,test,0.857 (0.72–0.93),0.737 (0.65–0.81),0.745,36,6,84,30
+"Comparación: el más bajo con especificidad ≥ 0,97 en val (3 % de rellamadas)",0.7115,val,0.667 (0.45–0.83),0.982 (0.91–1.00),0.856,14,7,56,1
+"Comparación: el más bajo con especificidad ≥ 0,97 en val (3 % de rellamadas)",0.7115,test,0.738 (0.59–0.85),0.930 (0.87–0.96),0.842,31,11,106,8
+Youden (val),0.5058,val,0.857 (0.65–0.95),0.965 (0.88–0.99),0.917,18,3,55,2
+Youden (val),0.5058,test,0.762 (0.61–0.87),0.930 (0.87–0.96),0.851,32,10,106,8

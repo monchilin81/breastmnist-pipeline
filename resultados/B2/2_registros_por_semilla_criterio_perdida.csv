@@ -1,0 +1,19 @@
+estrategia,semilla,f1_macro_val,f1_macro,epoca_elegida,epocas_entrenadas
+Desde cero,0,0.7593,0.7688,5,10
+Desde cero,1,0.7983,0.8276,15,20
+Desde cero,2,0.8101,0.7917,8,13
+Transfer learning,0,0.7692,0.7524,15,20
+Transfer learning,1,0.7768,0.7559,6,11
+Transfer learning,2,0.7692,0.7471,21,26
+Fine-tuning (layer4),0,0.8991,0.8559,8,13
+Fine-tuning (layer4),1,0.8956,0.8302,5,10
+Fine-tuning (layer4),2,0.9173,0.8234,5,10
+Fine-tuning (layer3+layer4),0,0.8803,0.8605,4,9
+Fine-tuning (layer3+layer4),1,0.8462,0.8769,4,9
+Fine-tuning (layer3+layer4),2,0.8803,0.8749,5,10
+Fine-tuning (layer2–layer4),0,0.7842,0.8126,1,6
+Fine-tuning (layer2–layer4),1,0.8655,0.8464,7,12
+Fine-tuning (layer2–layer4),2,0.8991,0.8823,4,9
+Fine-tuning (toda la red),0,0.8697,0.8126,3,8
+Fine-tuning (toda la red),1,0.8876,0.8749,5,10
+Fine-tuning (toda la red),2,0.8234,0.7855,2,7
