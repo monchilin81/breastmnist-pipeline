@@ -1,9 +1,9 @@
 {
  "variante": "Fine-tuning (layer4)",
  "n_bloques": 1,
- "semilla": 1,
- "f1_macro_val": 0.8991379310344827,
- "f1_macro_test": 0.8234204568841326,
+ "semilla": 0,
+ "f1_macro_val": 0.9172852598091199,
+ "f1_macro_test": 0.8511134676564157,
  "entrada": "128×128, gris repetido a 3 canales, normalización ImageNet (src/cnn.py: tensores_resnet)",
  "cargar": "m = cnn.crear_resnet(n_bloques); m.load_state_dict(torch.load('modelos/B2_finetuning.pt'))"
 }

@@ -1,0 +1,5 @@
+variante,F1 val,umbral (media ref. + 1 desv.),¿mejora clara frente a layer4?
+Fine-tuning (layer4),0.911 ± 0.009,0.920,referencia
+Fine-tuning (layer3+layer4),0.902 ± 0.015,0.920,no
+Fine-tuning (layer2–layer4),0.867 ± 0.024,0.920,no
+Fine-tuning (toda la red),0.892 ± 0.006,0.920,no
