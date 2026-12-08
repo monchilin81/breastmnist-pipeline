@@ -29,5 +29,5 @@
  ],
  "como_reconstruirlo": "ca.crear_modelo(rep, clf, semilla, **hiperparametros).fit(F_train, y_train); F = ca.rep_R1(X01, media, desv) | ca.descriptores_sift(X_u8).reshape(N, -1) | ca.embeddings(ca.extractor_resnet(True), X01)",
  "particion": "StratifiedKFold(5, shuffle=True, random_state=semilla) sobre train; sin identificador de paciente",
- "tiempo_min": 9.1
+ "tiempo_min": 14.1
 }

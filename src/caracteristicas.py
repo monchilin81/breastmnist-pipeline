@@ -164,7 +164,7 @@ def cronometrar(fn, *args, **kw):
 
 # ------------------------------------------------------------- Clasificadores
 CLASIFICADORES = ("SVM", "Random Forest")
-N_ARBOLES = 300     # con más árboles el Random Forest no sobreajusta, solo se estabiliza; 300 basta con 546 imágenes
+N_ARBOLES = 200     # el valor del cuaderno de malaria de clase (celda 111); con 50–500 árboles la F1 no cambia (comprobación del cuaderno)
 
 
 def usa_pca(rep):
@@ -182,7 +182,7 @@ def crear_modelo(rep, clf, semilla=0, memoria=None, **params):
     Forest decide con umbrales por variable y no le afecta la escala.
     - SVM: kernel RBF (frontera curva), gamma='scale' (1 / (n_variables · varianza), el valor por defecto que
       se adapta a la dimensión de cada representación); C y class_weight se eligen por validación cruzada.
-    - Random Forest: 300 árboles, max_features='sqrt' (el valor estándar en clasificación);
+    - Random Forest: 200 árboles (cuaderno de malaria), max_features='sqrt' (el valor estándar en clasificación);
       min_samples_leaf y class_weight se eligen por validación cruzada."""
     pasos = []
     if usa_pca(rep):
@@ -370,3 +370,22 @@ def media_desv(v, d=3):
     if np.isnan(v).all():                       # p. ej., el diagnóstico de la SVM en el Random Forest
         return "—"
     return f"{np.nanmean(v):.{d}f} ± {np.nanstd(v):.{d}f}"
+
+# ------------------------------------------------------- Auditoría de casi gemelas
+PASO_VALLE = 0.25   # anchura de los intervalos del histograma; con 0,1 y 0,2 sale el mismo recuento (comprobado en el cuaderno)
+
+
+def umbral_valle(dist, paso=PASO_VALLE):
+    """Umbral de «casi gemela» sacado de los datos: el mínimo del histograma de distancias al vecino más próximo
+    (intervalos de `paso`) entre el pico de las casi copias (por debajo de la mitad de la mediana) y el pico principal.
+    Si varios intervalos empatan en el mínimo, se toma el centro de todos ellos."""
+    dist = np.asarray(dist, float)
+    bordes = np.arange(0, dist.max() + paso, paso)
+    h, _ = np.histogram(dist, bordes)
+    c = (bordes[:-1] + bordes[1:]) / 2
+    mitad = np.median(dist) / 2
+    i1 = int(np.argmax(np.where(c < mitad, h, -1)))
+    i2 = int(np.argmax(np.where(c >= mitad, h, -1)))
+    tramo = np.arange(i1, i2 + 1)
+    minimos = tramo[h[tramo] == h[tramo].min()]
+    return float(c[minimos].mean())

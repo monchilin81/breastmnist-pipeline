@@ -1,0 +1,8 @@
+corte,umbral,val: casi idénticas,val: de ellas malignas,test: casi idénticas,test: de ellas malignas
+"valle, intervalos de 0.1",1.53,31 de 78 (40 %),4,60 de 156 (38 %),10
+"valle, intervalos de 0.2",1.5,31 de 78 (40 %),4,60 de 156 (38 %),10
+"valle, intervalos de 0.25",1.625,31 de 78 (40 %),4,60 de 156 (38 %),10
+mediana / 2,1.465,31 de 78 (40 %),4,60 de 156 (38 %),10
+mediana / 3,0.977,30 de 78 (38 %),3,54 de 156 (35 %),9
+mediana / 4,0.732,25 de 78 (32 %),2,42 de 156 (27 %),4
+mediana / 5,0.586,19 de 78 (24 %),2,31 de 156 (20 %),2

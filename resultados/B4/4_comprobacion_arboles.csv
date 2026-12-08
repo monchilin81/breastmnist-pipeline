@@ -1,0 +1,11 @@
+Árboles,Representación,"F1 macro (CV, 3 semillas)"
+50,R1 — píxeles + PCA,0.686 ± 0.038
+50,R3 — ResNet-18 ImageNet,0.770 ± 0.033
+100,R1 — píxeles + PCA,0.694 ± 0.033
+100,R3 — ResNet-18 ImageNet,0.775 ± 0.040
+200,R1 — píxeles + PCA,0.714 ± 0.043
+200,R3 — ResNet-18 ImageNet,0.772 ± 0.039
+300,R1 — píxeles + PCA,0.712 ± 0.043
+300,R3 — ResNet-18 ImageNet,0.770 ± 0.042
+500,R1 — píxeles + PCA,0.705 ± 0.024
+500,R3 — ResNet-18 ImageNet,0.770 ± 0.034

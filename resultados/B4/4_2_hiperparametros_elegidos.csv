@@ -3,17 +3,17 @@ R1 — píxeles + PCA,SVM,C,1: 7 · 10: 5 · 100: 3
 R1 — píxeles + PCA,SVM,class_weight,balanced: 10
 R1 — píxeles + PCA,SVM,PCA n_components,100: 10 · 50: 3 · 20: 2
 R1 — píxeles + PCA,Random Forest,class_weight,balanced: 15
-R1 — píxeles + PCA,Random Forest,min_samples_leaf,1: 8 · 10: 4 · 3: 3
-R1 — píxeles + PCA,Random Forest,PCA n_components,100: 9 · 20: 3 · 50: 3
+R1 — píxeles + PCA,Random Forest,min_samples_leaf,1: 9 · 3: 4 · 10: 2
+R1 — píxeles + PCA,Random Forest,PCA n_components,100: 5 · 50: 5 · 20: 5
 R2 — SIFT denso + BoVW (k = 128),SVM,C,1: 12 · 10: 2 · 100: 1
 R2 — SIFT denso + BoVW (k = 128),SVM,class_weight,balanced: 12
 R2 — SIFT denso + BoVW (k = 128),Random Forest,class_weight,balanced: 15
-R2 — SIFT denso + BoVW (k = 128),Random Forest,min_samples_leaf,1: 9 · 3: 6
+R2 — SIFT denso + BoVW (k = 128),Random Forest,min_samples_leaf,1: 12 · 3: 2 · 10: 1
 R3 — ResNet-18 ImageNet,SVM,C,1: 10 · 10: 5
 R3 — ResNet-18 ImageNet,SVM,class_weight,balanced: 10
 R3 — ResNet-18 ImageNet,Random Forest,class_weight,balanced: 15
-R3 — ResNet-18 ImageNet,Random Forest,min_samples_leaf,3: 6 · 10: 5 · 1: 4
+R3 — ResNet-18 ImageNet,Random Forest,min_samples_leaf,1: 6 · 3: 5 · 10: 4
 R3c — ResNet-18 sin preentrenar (control),SVM,C,10: 9 · 100: 4 · 1: 2
 R3c — ResNet-18 sin preentrenar (control),SVM,class_weight,balanced: 7
 R3c — ResNet-18 sin preentrenar (control),Random Forest,class_weight,balanced: 15
-R3c — ResNet-18 sin preentrenar (control),Random Forest,min_samples_leaf,1: 11 · 3: 4
+R3c — ResNet-18 sin preentrenar (control),Random Forest,min_samples_leaf,1: 9 · 3: 6
