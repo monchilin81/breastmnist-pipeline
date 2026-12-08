@@ -1,0 +1,7 @@
+metadato que haría falta,para qué
+Identificador de paciente,Partir por paciente y no por imagen (evita la fuga de casi gemelas)
+Edad,Rendimiento por grupos de edad (la densidad mamaria cambia con la edad)
+Densidad mamaria (BI-RADS a–d),En mamas densas la ecografía y el modelo pueden comportarse distinto
+"Equipo, fabricante y sonda","Robustez real entre equipos, no simulada"
+Centro y protocolo de adquisición,Validación externa en otro hospital
+Tipo de lesión y tamaño (histología),"Separar normal y benigno, que BreastMNIST junta en una clase, y ver los cánceres pequeños"

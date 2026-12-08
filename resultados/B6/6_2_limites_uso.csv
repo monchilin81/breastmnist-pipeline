@@ -1,0 +1,7 @@
+degradacion,F1 sin degradar,peor F1,nivel del peor,caída máxima,último nivel aceptable,primer nivel con caída > tolerancia
+Ruido gaussiano,0.823,0.479,0.2,0.344,0.02,0.04
+Speckle (multiplicativo),0.823,0.426,0.4,0.397,0.05,0.075
+Gamma (contraste) (γ < 1),0.823,0.684,0.33,0.139,0.5,0.4
+Gamma (contraste) (γ > 1),0.823,0.741,3.0,0.083,2.0,2.5
+Resolución,0.823,0.536,9.0,0.288,28.0,26.0
+Desenfoque,0.823,0.57,1.5,0.254,0.25,0.5

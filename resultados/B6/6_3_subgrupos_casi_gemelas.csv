@@ -1,0 +1,7 @@
+subgrupo,umbral,n,malignas,F1 macro,sensibilidad,especificidad,VP,FN,VN,FP
+Con casi gemela en train,"0,5",60,10,0.833,0.8,0.92,8,2,46,4
+Con casi gemela en train,clínico,60,10,0.773,0.8,0.86,8,2,43,7
+Sin casi gemela en train,"0,5",96,32,0.812,0.75,0.875,24,8,56,8
+Sin casi gemela en train,clínico,96,32,0.762,0.875,0.719,28,4,46,18
+Todo el test,"0,5",156,42,0.823,0.762,0.895,32,10,102,12
+Todo el test,clínico,156,42,0.775,0.857,0.781,36,6,89,25
