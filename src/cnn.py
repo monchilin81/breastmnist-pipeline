@@ -3,8 +3,10 @@
 Protocolo (enunciado v5, bloque 2): 3 semillas, early stopping con validación (la época con mejor
 F1 macro en validación, como define el enunciado), test una sola vez por modelo, baseline trivial.
 Hiperparámetros de entrenamiento del cuaderno de clase de CNN (Segunda práctica,
-`convolutional_neural_networks_practice.ipynb`, celdas 22 y 27): lotes de 16 (`BATCH_FINAL`),
-paciencia 5 (`PATIENCE_FINAL`), tasa 1e-3 (`LR_FINAL`) y 1e-4 en fine-tuning (`LR_FINETUNING`).
+`convolutional_neural_networks_practice.ipynb`, celdas 22, 25 y 27): lotes de 16 (`BATCH_FINAL`),
+paciencia 5 en la red desde cero (`PATIENCE_FINAL`) y 4 en transfer learning y fine-tuning (`patience=4`),
+tasa 1e-3 (`LR_FINAL`) y 1e-4 en fine-tuning (`LR_FINETUNING`). El tope de 15 épocas de clase no se usa:
+el enunciado v5 dice que las épocas las marca el early stopping, y el tope queda solo como red de seguridad.
 Clase positiva = maligno (1), ver src/datos.py.
 """
 import copy
@@ -53,11 +55,12 @@ class CNNCero(nn.Module):
     """Tres bloques convolución 3×3 → BatchNorm → ReLU → max-pooling 2×2 (28 → 14 → 7 → 3 px)
     con 16, 32 y 64 filtros, y dropout 0,4: los bloques, los filtros y el dropout son los de la
     `CNNDesdeCero` del cuaderno de clase de CNN (celdas 11 y 22).
-    Cambio nuestro (el enunciado pide arquitectura propia y justificada): la cabeza. En vez de
-    aplanar y pasar por una capa densa de 64 (clase), se hace la media global de cada mapa
-    (global average pooling) y una capa lineal a 2 clases. Así la cabeza tiene 130 parámetros en
-    vez de 37.058 (576·64 + 64 + 64·2 + 2): con 546 imágenes de entrenamiento, menos parámetros
-    que ajustar dejan menos margen para memorizarlas."""
+    Cambio nuestro (el enunciado pide arquitectura propia y justificada): la cabeza. La de clase, con
+    entrada de 128 px, aplana un mapa de 16 × 16 × 64 y lo pasa por una capa densa de 64 entre dos
+    dropout. Con nuestra entrada de 28 px el mapa final es de 3 × 3 × 64, y esa misma cabeza tendría
+    37.058 parámetros (576·64 + 64 + 64·2 + 2). En su lugar se hace la media global de cada mapa
+    (global average pooling), un dropout y una capa lineal a 2 clases: 130 parámetros. Con 546
+    imágenes de entrenamiento, menos parámetros que ajustar dejan menos margen para memorizarlas."""
 
     def __init__(self, canales=(16, 32, 64), dropout=0.4):
         super().__init__()

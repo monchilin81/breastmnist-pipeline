@@ -3,7 +3,7 @@
 ## 1. Identificación
 - Nombre del sistema: clasificador de malignidad en ecografía de mama (ResNet-18 fine-tuned) · Versión: 1 (proyecto)
 - Grupo / autores: Grupo 4 — Lucas Lausín Suárez, Candela Bordas de la Chica, Damián Vidal Castañer
-- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de f3f02e5 (se actualiza con el commit del B6)
+- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de 1502871 (se actualiza con el commit del B6)
 
 ## 2. Uso previsto
 - 2.1 Qué hace: da la probabilidad de que una ecografía de mama de 28 × 28 px muestre una lesión maligna.
@@ -31,10 +31,11 @@
 - Degradación a la que es más frágil: speckle (multiplicativo)
 - Caída de F1 con esa degradación: de 0,823 a 0,426 (con speckle (multiplicativo) a σ = 0,4)
 - Nivel de degradación a partir del cual NO debe usarse: speckle (multiplicativo) desde σ = 0,075 (último nivel aceptable: σ = 0,05) (primer nivel con caída de F1 > 0,05)
+- Límites de uso de todas las degradaciones probadas (primer nivel con caída de F1 > 0,05): ruido gaussiano desde σ = 0,04 (último aceptable: σ = 0,02); speckle (multiplicativo) desde σ = 0,075 (último aceptable: σ = 0,05); gamma (contraste) (γ < 1) desde γ = 0,4 (último aceptable: γ = 0,5); gamma (contraste) (γ > 1) desde γ = 2,5 (último aceptable: γ = 2); resolución desde 26 px de lado (último aceptable: 28 px de lado); desenfoque desde σ = 0,5 px (último aceptable: σ = 0,25 px)
 - Ruido: el límite está entre σ = 0,02 y σ = 0,04, es decir, 2,0 a 4,0 veces el ruido real medido en el B1 (σ ≈ 0,010)
 
 ## 6. Limitaciones conocidas (medidas por el grupo)
-- L1: frágil frente a speckle (multiplicativo): F1 de 0,823 a 0,426. En ese nivel llama maligna al 5% de las imágenes (sin degradar, al 28%). Con las otras dos semillas la caída máxima con esa degradación es 0,438 y 0,417: la robustez depende del modelo concreto. Evidencia: B6, figuras 6_2_curvas_degradacion y 6_2_tres_modelos.
+- L1: frágil frente a speckle (multiplicativo): F1 de 0,823 a 0,426. En ese nivel llama maligna al 5% de las imágenes (sin degradar, al 28%). Con la misma prueba para los tres modelos del B2 (una semilla de ruido), donde más difieren es frente a desenfoque: caída máxima 0,254 con el desplegado y 0,639 y 0,598 con las otras dos semillas, así que la robustez depende del modelo concreto. Evidencia: B6, figuras 6_2_curvas_degradacion y 6_2_tres_modelos.
 - L2: la partición es por imagen y 54 de las 156 imágenes del test tienen una casi gemela en train, así que no podemos asegurar que el test mida pacientes nuevos. F1 macro con casi gemela frente a sin ella: 0,816 frente a 0,821 con el umbral 0,5, y 0,772 frente a 0,765 con el clínico: la diferencia cambia de signo según el umbral, así que no es concluyente. Con solo 9 malignas en ese grupo, es orientativo. Evidencia: B4 (auditoría de casi duplicados) y B6, tabla 6_3.
 - L3: con el umbral fijado en validación (sensibilidad 0,90), en test se quedan 6 malignas sin detectar de 42 (sensibilidad 0,86). Evidencia: B6, tabla 6_4_umbrales.
 - L4: no cumple a la vez alta sensibilidad y pocas rellamadas. Si el modelo decidiera solo, a 6 por 1000 rellamaría por falsa alarma al 22 % de las mujeres cribadas, frente al 3 % que se exige a un cribado de calidad, y el VPP sería del 2,3%. Con el umbral que busca el 3 % (especificidad ≥ 0,97 en validación) las falsas rellamadas bajan al 9 % en test, pero se escapan 11 malignas de 42 en vez de 6. Por eso solo puede usarse como apoyo al radiólogo. Evidencia: B6, tablas 6_4_umbrales y 6_4_vpp_prevalencia.
@@ -55,7 +56,7 @@
 ## 9. Monitorización post-despliegue
 - Qué se mide: la tasa de rellamadas por falsos positivos y los cánceres detectados por cada 1000 mujeres cribadas (el resultado del radiólogo con la IA), el ruido y el contraste de las imágenes que llegan (σ estimado y gamma), y la sensibilidad con los cánceres de intervalo (los que aparecen entre dos rondas de cribado).
 - Frecuencia: semanal la deriva de las imágenes y las rellamadas, como en el ejemplo de referencia. La tasa de detección y la sensibilidad, una vez al año: a 6–7 por 1000 hacen falta unas 6500 mujeres cribadas para reunir tantos cánceres como nuestro test (42), y la sensibilidad exige esperar a los cánceres de intervalo.
-- Qué dispara una revisión: imágenes por encima del límite de uso de la sección 5; falsas rellamadas por encima del 3 % (criterio de calidad del cribado de mama); menos de 2,5 cánceres detectados por 1000; sensibilidad por debajo de 0,75. Los dos últimos son los mínimos aceptables para radiólogos en cribado de Lehman et al. (Radiology, 2017), donde el radiólogo medio tiene sensibilidad 0,87 y detecta 5,1 por 1000.
+- Qué dispara una revisión: imágenes por encima de cualquiera de los límites de uso de la sección 5; falsas rellamadas por encima del 3 % (criterio de calidad del cribado de mama); menos cánceres detectados de los que corresponden a la prevalencia con la sensibilidad mínima aceptable, es decir, menos de 4,5–5,25 por 1000 (6–7 por 1000 × 0,75); sensibilidad por debajo de 0,75. Ese 0,75 es la sensibilidad mínima aceptable para radiólogos en cribado según Lehman et al. (Radiology, 2017), donde el radiólogo medio tiene 0,87.
 
 ## 10. Declaración
 «Los abajo firmantes declaran que las limitaciones recogidas en el apartado 6 son las detectadas experimentalmente y que no se ha omitido ninguna limitación conocida.»
