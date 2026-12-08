@@ -1,0 +1,9 @@
+configuración,semilla,n,mínimo,percentil 5,mediana,sintéticas más cerca que la mediana de val→train (%)
+estándar (lr de D 2·10⁻⁴),0,500,2.263,2.633,3.257,43.6
+estándar (lr de D 2·10⁻⁴),1,500,2.083,2.514,3.141,55.4
+estándar (lr de D 2·10⁻⁴),2,500,1.97,2.538,3.169,51.2
+D más lento (lr de D 5·10⁻⁵),0,500,2.185,2.581,3.163,53.4
+D más lento (lr de D 5·10⁻⁵),1,500,2.113,2.57,3.095,59.6
+D más lento (lr de D 5·10⁻⁵),2,500,2.053,2.625,3.26,44.0
+Referencia: val → train (malignas),—,21,0.208,0.354,3.195,
+Referencia: train → otra de train,—,147,0.105,0.51,3.102,

@@ -1,0 +1,9 @@
+σ del umbral,PSNR sin,PSNR con,diferencia media,desv. de la diferencia,imágenes en que gana con,n,ruido
+0.05,22.226,22.272,0.047,0.025,77,78,gaussiano
+0.1,26.868,28.047,1.179,0.266,77,78,gaussiano
+0.15,25.835,26.479,0.645,0.38,74,78,gaussiano
+0.2,25.13,25.571,0.441,0.508,63,78,gaussiano
+0.05,23.402,23.552,0.149,0.224,76,78,speckle
+0.1,26.957,28.005,1.048,0.381,76,78,speckle
+0.15,26.059,26.696,0.638,0.468,73,78,speckle
+0.2,25.43,25.833,0.403,0.582,64,78,speckle

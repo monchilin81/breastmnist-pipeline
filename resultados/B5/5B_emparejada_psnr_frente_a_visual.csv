@@ -1,0 +1,5 @@
+método,a,b,PSNR a − b (dB),desv. de la diferencia,gana a por PSNR,gana b por PSNR,más SSIM con a,más SSIM con b,n
+Gaussiano,1.0,0.75,0.127,0.564,45,33,26,52,78
+TV (variación total),0.1,0.05,0.764,1.005,63,15,24,54,78
+Wavelet,0.1,0.075,1.735,1.997,57,21,53,25,78
+NL-means,1.6,1.3,0.329,0.796,48,30,24,54,78

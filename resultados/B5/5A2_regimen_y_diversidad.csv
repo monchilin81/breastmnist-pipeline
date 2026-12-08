@@ -1,0 +1,7 @@
+configuración,semilla,D(x) final,D(G(z)) final,régimen,diversidad sintéticas,diversidad reales,tiempo_s
+estándar (lr de D 2·10⁻⁴),0,0.873,0.028,gana el discriminador,5.693,5.662,185.182
+estándar (lr de D 2·10⁻⁴),1,0.835,0.066,gana el discriminador,5.414,5.662,177.857
+estándar (lr de D 2·10⁻⁴),2,0.841,0.06,gana el discriminador,5.494,5.662,156.969
+D más lento (lr de D 5·10⁻⁵),0,0.627,0.273,más cerca del equilibrio,5.575,5.662,168.121
+D más lento (lr de D 5·10⁻⁵),1,0.636,0.265,más cerca del equilibrio,5.539,5.662,169.041
+D más lento (lr de D 5·10⁻⁵),2,0.642,0.256,más cerca del equilibrio,5.629,5.662,148.937

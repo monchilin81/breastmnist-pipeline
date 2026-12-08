@@ -1,0 +1,9 @@
+comparación,métrica,diferencia por semilla,media,desv. de la referencia entre semillas,¿mejora clara? (media > desv. de la referencia)
+Aumento sintético (GAN) − Aumento clásico,f1_macro,"[-0.001, 0.004, -0.011]",-0.003,0.019,no
+Aumento sintético (GAN) − Aumento clásico,sensibilidad,"[-0.048, 0.024, -0.024]",-0.016,0.03,no
+Aumento sintético (GAN) − Base (solo reales),f1_macro,"[-0.003, -0.006, -0.032]",-0.014,0.012,no
+Aumento sintético (GAN) − Base (solo reales),sensibilidad,"[0.024, 0.048, -0.071]",0.0,0.022,no
+Aumento clásico − Base (solo reales),f1_macro,"[-0.002, -0.01, -0.021]",-0.011,0.012,no
+Aumento clásico − Base (solo reales),sensibilidad,"[0.071, 0.024, -0.048]",0.016,0.022,no
+"Comprobación: sintético, D más lento (lr de D 5·10⁻⁵) − Aumento sintético (GAN)",f1_macro,"[-0.007, -0.004, 0.006]",-0.001,0.025,no
+"Comprobación: sintético, D más lento (lr de D 5·10⁻⁵) − Aumento sintético (GAN)",sensibilidad,"[0.0, -0.024, 0.0]",-0.008,0.03,no
