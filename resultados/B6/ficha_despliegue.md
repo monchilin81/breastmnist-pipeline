@@ -3,7 +3,7 @@
 ## 1. Identificación
 - Nombre del sistema: clasificador de malignidad en ecografía de mama (ResNet-18 fine-tuned) · Versión: 1 (proyecto)
 - Grupo / autores: Grupo 4 — Lucas Lausín Suárez, Candela Bordas de la Chica, Damián Vidal Castañer
-- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de 1502871 (se actualiza con el commit del B6)
+- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de ea6e32f (se actualiza con el commit del B6)
 
 ## 2. Uso previsto
 - 2.1 Qué hace: da la probabilidad de que una ecografía de mama de 28 × 28 px muestre una lesión maligna.
@@ -17,7 +17,7 @@
 - Nº de centros y equipos: no consta en BreastMNIST
 - Distribución demográfica conocida: ninguna en el archivo
 - Metadatos NO disponibles (y que harían falta): identificador de paciente, edad, densidad mamaria, equipo, centro, histología
-- Partición: por imagen (la oficial de MedMNIST). Hay 54 imágenes de test con una casi gemela en train (6.3)
+- Partición: por imagen (la oficial de MedMNIST). Hay 60 imágenes de test con una casi gemela en train (6.3)
 
 ## 4. Rendimiento
 - Métrica primaria: F1 macro en test, umbral 0,5: 0,823 (modelo desplegado, semilla 2; 0,838 ± 0,011 con 3 semillas en el B2)
@@ -36,7 +36,7 @@
 
 ## 6. Limitaciones conocidas (medidas por el grupo)
 - L1: frágil frente a speckle (multiplicativo): F1 de 0,823 a 0,426. En ese nivel llama maligna al 5% de las imágenes (sin degradar, al 28%). Con la misma prueba para los tres modelos del B2 (una semilla de ruido), donde más difieren es frente a desenfoque: caída máxima 0,254 con el desplegado y 0,639 y 0,598 con las otras dos semillas, así que la robustez depende del modelo concreto. Evidencia: B6, figuras 6_2_curvas_degradacion y 6_2_tres_modelos.
-- L2: la partición es por imagen y 54 de las 156 imágenes del test tienen una casi gemela en train, así que no podemos asegurar que el test mida pacientes nuevos. F1 macro con casi gemela frente a sin ella: 0,816 frente a 0,821 con el umbral 0,5, y 0,772 frente a 0,765 con el clínico: la diferencia cambia de signo según el umbral, así que no es concluyente. Con solo 9 malignas en ese grupo, es orientativo. Evidencia: B4 (auditoría de casi duplicados) y B6, tabla 6_3.
+- L2: la partición es por imagen y 60 de las 156 imágenes del test tienen una casi gemela en train, así que no podemos asegurar que el test mida pacientes nuevos. F1 macro con casi gemela frente a sin ella: 0,833 frente a 0,812 con el umbral 0,5, y 0,773 frente a 0,762 con el clínico: en los dos casos rinde mejor en las que tienen casi gemela, así que la cifra de test podría estar inflada. Con solo 10 malignas en ese grupo, es orientativo. Evidencia: B4 (auditoría de casi duplicados) y B6, tabla 6_3.
 - L3: con el umbral fijado en validación (sensibilidad 0,90), en test se quedan 6 malignas sin detectar de 42 (sensibilidad 0,86). Evidencia: B6, tabla 6_4_umbrales.
 - L4: no cumple a la vez alta sensibilidad y pocas rellamadas. Si el modelo decidiera solo, a 6 por 1000 rellamaría por falsa alarma al 22 % de las mujeres cribadas, frente al 3 % que se exige a un cribado de calidad, y el VPP sería del 2,3%. Con el umbral que busca el 3 % (especificidad ≥ 0,97 en validación) las falsas rellamadas bajan al 9 % en test, pero se escapan 11 malignas de 42 en vez de 6. Por eso solo puede usarse como apoyo al radiólogo. Evidencia: B6, tablas 6_4_umbrales y 6_4_vpp_prevalencia.
 - Qué haría falta para corregirlas (fuera del alcance de un proyecto de clase): un modelo mejor, entrenado con imágenes a su resolución original y no a 28 px y con aumento de datos de ruido, speckle y desenfoque (L1), con más datos, identificador de paciente y varios centros y equipos (L2 y L4), y validado de forma prospectiva en el hospital antes de usarlo.

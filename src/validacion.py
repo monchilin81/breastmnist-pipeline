@@ -225,11 +225,27 @@ def limite_uso(df, metrica="f1_macro_05", tolerancia=0.05):
 
 
 # ------------------------------------------------ 6.3 Casi gemelas (fuga)
+def umbral_valle(dist, paso=0.25):
+    """El mismo criterio que la auditoría del B4 (`caracteristicas.umbral_valle`): el mínimo del histograma de
+    distancias al vecino más próximo (intervalos de `paso`) entre el pico de las casi copias (por debajo de la mitad
+    de la mediana) y el pico principal; si varios intervalos empatan, el centro de todos ellos."""
+    dist = np.asarray(dist, float)
+    bordes = np.arange(0, dist.max() + paso, paso)
+    h, _ = np.histogram(dist, bordes)
+    c = (bordes[:-1] + bordes[1:]) / 2
+    mitad = np.median(dist) / 2
+    i1 = int(np.argmax(np.where(c < mitad, h, -1)))
+    i2 = int(np.argmax(np.where(c >= mitad, h, -1)))
+    tramo = np.arange(i1, i2 + 1)
+    minimos = tramo[h[tramo] == h[tramo].min()]
+    return float(c[minimos].mean())
+
+
 def casi_gemelas(X_consulta, X_train):
     """Distancia euclídea (28 px en [0, 1]) de cada imagen a la más parecida de train, y la marca de «casi
-    idéntica» con el mismo umbral que la auditoría del B4: la mediana de train → otra de train dividida entre 3."""
+    idéntica» con el mismo umbral que la auditoría del B4: el valle del histograma de train → otra de train."""
     Pt = X_train.reshape(len(X_train), -1)
     d_tr = pairwise_distances(Pt); np.fill_diagonal(d_tr, np.inf)
-    umbral = float(np.median(d_tr.min(1)) / 3)
+    umbral = umbral_valle(d_tr.min(1))
     d = pairwise_distances(X_consulta.reshape(len(X_consulta), -1), Pt).min(1)
     return d, d < umbral, umbral
