@@ -1,14 +1,14 @@
 operación,área media (px²),regiones por máscara
-sin morfología,4253.22,1.0
-apertura r=1,4252.29,1.0
-cierre r=1,4253.6,1.0
-apertura+cierre r=1,4252.56,1.0
-apertura r=2,4250.82,1.0
-cierre r=2,4254.04,1.0
-apertura+cierre r=2,4251.47,1.0
-apertura r=3,4249.16,1.0
-cierre r=3,4254.22,1.0
-apertura+cierre r=3,4249.87,1.0
-apertura r=5,4243.16,1.0
-cierre r=5,4255.4,1.0
-apertura+cierre r=5,4244.53,1.0
+sin morfología,4224.31,1.0
+apertura r=1,4223.4,1.0
+cierre r=1,4224.64,1.0
+apertura+cierre r=1,4223.62,1.0
+apertura r=2,4221.53,1.0
+cierre r=2,4225.22,1.0
+apertura+cierre r=2,4222.29,1.0
+apertura r=3,4220.09,1.0
+cierre r=3,4225.42,1.0
+apertura+cierre r=3,4220.91,1.0
+apertura r=5,4213.78,1.0
+cierre r=5,4226.42,1.0
+apertura+cierre r=5,4215.24,1.0

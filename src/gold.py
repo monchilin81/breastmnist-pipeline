@@ -56,7 +56,7 @@ def estado_anotaciones(carpeta_anot, indices=INDICES_GOLD):
             for a in ANOTADORES}
 
 
-def leer_mascara(ruta, tam=TAM):
+def leer_mascara(ruta, tam=TAM, umbral=128):
     """Lee una máscara PNG y la pasa a booleana (lesión = blanco).
     Admite gris, RGB o RGBA (Photopea/GIMP exportan a veces en color): se promedian los canales de
     color y se umbraliza en 128, así que el suavizado del borde (antialiasing) se reparte al 50 %.
@@ -69,7 +69,7 @@ def leer_mascara(ruta, tam=TAM):
     if m.shape != (tam, tam):
         raise ValueError(f"{ruta} mide {m.shape}, y tiene que medir {tam} × {tam} px como la imagen gold")
     intermedios = float(np.mean((m > 10) & (m < 245)))
-    return m >= 128, intermedios
+    return m >= umbral, intermedios
 
 
 def rellenar_huecos(m):
@@ -80,15 +80,16 @@ def rellenar_huecos(m):
     return ndi.binary_fill_holes(m)
 
 
-def cargar_anotaciones(carpeta_anot, indices=INDICES_GOLD, rellenar=True):
+def cargar_anotaciones(carpeta_anot, indices=INDICES_GOLD, rellenar=True, umbral=128):
     """{letra: array (15, 128, 128) bool}, en el orden de `indices`, y una tabla de control
     (área, huecos rellenados y fracción de grises intermedios de cada máscara).
-    Con `rellenar=True` (lo que usa el proyecto) se rellenan los huecos interiores igual para A, B y C."""
+    Con `rellenar=True` (lo que usa el proyecto) se rellenan los huecos interiores igual para A, B y C.
+    `umbral`: nivel de gris a partir del cual un píxel es lesión (128 en el proyecto; 1 = cualquier píxel pintado)."""
     anot, filas = {}, []
     for a in ANOTADORES:
         ms = []
         for i in indices:
-            m, inter = leer_mascara(carpeta_anot / a / f"{nombre(i)}.png")
+            m, inter = leer_mascara(carpeta_anot / a / f"{nombre(i)}.png", umbral=umbral)
             relleno = rellenar_huecos(m) if rellenar else m
             ms.append(relleno)
             filas.append({"anotador": a, "imagen": nombre(i), "area_px": int(relleno.sum()),

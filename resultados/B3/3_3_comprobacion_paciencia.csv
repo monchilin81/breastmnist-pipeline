@@ -1,0 +1,11 @@
+criterio de parada,paciencia,épocas elegidas,épocas entrenadas,Dice en las gold (3 semillas)
+pérdida de control (el del proyecto),3,"26, 16, 22","29, 19, 25",0.500 ± 0.004
+pérdida de control (el del proyecto),5,"26, 22, 27","31, 27, 32",0.501 ± 0.005
+pérdida de control (el del proyecto),10,"26, 22, 41","36, 32, 51",0.500 ± 0.004
+pérdida de control (el del proyecto),15,"26, 22, 41","41, 37, 56",0.500 ± 0.004
+pérdida de control (el del proyecto),sin parar (100 épocas),"26, 52, 41","100, 100, 100",0.501 ± 0.002
+Dice de control,3,"26, 16, 22","29, 19, 25",0.500 ± 0.004
+Dice de control,5,"26, 22, 27","31, 27, 32",0.501 ± 0.005
+Dice de control,10,"45, 22, 55","55, 32, 65",0.496 ± 0.002
+Dice de control,15,"45, 22, 55","60, 37, 70",0.496 ± 0.002
+Dice de control,sin parar (100 épocas),"79, 95, 96","100, 100, 100",0.500 ± 0.005

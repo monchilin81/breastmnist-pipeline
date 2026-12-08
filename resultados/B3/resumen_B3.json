@@ -26,12 +26,12 @@
  "unet_dice_val_vs_silver": [
   0.947,
   0.9436,
-  0.9479
+  0.946
  ],
  "unet_dice_gold_vs_maestro": [
   0.9375,
   0.9336,
-  0.9419
+  0.9435
  ],
- "tiempo_min": 6.9
+ "tiempo_min": 31.7
 }

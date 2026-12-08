@@ -10,7 +10,7 @@ Referencia: consenso 2 de 3 anotadores. Media ± desviación entre imágenes. Di
 | Watershed (marcadores por distancia) | 0.450 ± 0.250 | 0.324 ± 0.213 | 52.8 ± 24.0 | 48.4 ± 23.6 | 0.587 ± 0.290 | 0.735 ± 0.207 | 0 |  | distancia_min=15 |
 | Snake (contorno activo) | 0.500 ± 0.216 | 0.360 ± 0.192 | 35.3 ± 14.0 | 33.0 ± 13.6 | 0.598 ± 0.219 | 0.832 ± 0.069 | 0 |  | inicio=centro40, iteraciones=100 · MEJOR CLÁSICO (maestro del silver) |
 | k-means | 0.387 ± 0.180 | 0.256 ± 0.145 | 65.1 ± 21.6 | 59.3 ± 20.6 | 0.785 ± 0.236 | 0.502 ± 0.128 | 0 |  | k=2 |
-| U-Net (silver de Snake (contorno activo)) | 0.500 ± 0.225 | 0.363 ± 0.198 | 34.8 ± 15.1 | 32.5 ± 14.5 | 0.604 ± 0.235 | 0.828 ± 0.068 | 0 | 0.004 | 3 semillas |
+| U-Net (silver de Snake (contorno activo)) | 0.501 ± 0.228 | 0.364 ± 0.201 | 34.7 ± 15.0 | 32.3 ± 14.5 | 0.602 ± 0.239 | 0.830 ± 0.069 | 0 | 0.005 | 3 semillas |
 | U-Net + morfología |  |  |  |  |  |  |  |  | ninguna apertura/cierre mejora con claridad (ver 3.4) |
 | Ampliación: Snake (contorno activo) con compensación de profundidad | 0.494 ± 0.225 | 0.356 ± 0.195 | 35.0 ± 14.0 | 32.6 ± 13.9 | 0.601 ± 0.243 | 0.826 ± 0.067 | 0 |  | ¿mejora clara? no |
 | Ampliación: top-hat + umbral + relleno | 0.550 ± 0.305 | 0.437 ± 0.281 | 37.0 ± 18.9 | 32.6 ± 17.9 | 0.533 ± 0.333 | 0.957 ± 0.049 | 0 |  | radio=30, factor=1.0 |

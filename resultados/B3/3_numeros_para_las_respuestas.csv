@@ -2,8 +2,8 @@ cantidad,valor
 Techo humano: Dice medio entre pares (desv. entre las 45 comparaciones),0.682 ± 0.186
 Techo humano: peor par-imagen (mín.) y mejor (máx.),0.212 – 0.919
 Maestro (Snake (contorno activo)): Dice medio frente al consenso,0.500 ± 0.216
-U-Net: Dice medio frente al consenso (media de 3 semillas por imagen),0.500 ± 0.225
-U-Net − maestro: diferencia media imagen a imagen (error típico),+0.000 (0.007)
-U-Net − techo humano: diferencia media imagen a imagen (error típico),-0.182 (0.072)
+U-Net: Dice medio frente al consenso (media de 3 semillas por imagen),0.501 ± 0.228
+U-Net − maestro: diferencia media imagen a imagen (error típico),+0.001 (0.008)
+U-Net − techo humano: diferencia media imagen a imagen (error típico),-0.181 (0.072)
 Imágenes en que la U-Net supera a su maestro,8 de 15
 Imágenes en que la U-Net supera al acuerdo humano,3 de 15

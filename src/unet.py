@@ -98,10 +98,11 @@ def dice_binario(P, M, umbral=0.5):
     return float(d.mean())
 
 
-def entrenar(modelo, Xtr, Mtr, Xct, Mct, disp, lr=1e-3, epocas_max=150, paciencia=15, bs=16, volteo=True):
+def entrenar(modelo, Xtr, Mtr, Xct, Mct, disp, lr=1e-3, epocas_max=100, paciencia=5, bs=16, volteo=True):
     """Adam + (BCE + Dice). Al final de cada época se mide la pérdida y el Dice en el conjunto de
     control (máscaras silver que no se usan para entrenar); se guarda la época con MENOR pérdida de
-    control y se para tras `paciencia` épocas sin mejorar (early stopping, como en el B2).
+    control y se para tras `paciencia` épocas sin mejorar (early stopping, como en el B2; paciencia 5, la de la CNN
+    del cuaderno de clase).
     Aumento de datos: volteo horizontal al azar (no vertical: en ecografía arriba es la piel y la
     sombra acústica cae hacia abajo)."""
     modelo = modelo.to(disp)
