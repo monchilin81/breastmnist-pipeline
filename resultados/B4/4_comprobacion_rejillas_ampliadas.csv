@@ -1,0 +1,5 @@
+Representación,Clasificador,"F1 macro, rejilla principal","F1 macro, rejilla ampliada",¿Mejora clara (> 1 desv.)?,Elegidos con la ampliada (de 15)
+R1 — píxeles + PCA,SVM,0.709 ± 0.043,0.718 ± 0.042,no,"C=1, n_components=100: 3 · C=1, n_components=150: 3 · C=10, n_components=100: 2 · C=100, n_components=100: 2 · C=10, n_components=50: 2 · C=1000, n_components=20: 1 · C=10, n_components=150: 1 · C=1, n_components=20: 1"
+R1 — píxeles + PCA,Random Forest,0.714 ± 0.043,0.703 ± 0.052,no,n_components=100: 4 · n_components=50: 4 · n_components=20: 4 · n_components=150: 3
+R3c — ResNet-18 sin preentrenar (control),SVM,0.737 ± 0.043,0.738 ± 0.044,no,C=10: 8 · C=1000: 3 · C=100: 2 · C=1: 2
+R3 — ResNet-18 ImageNet,SVM,0.793 ± 0.045,0.793 ± 0.045,no,C=1: 10 · C=10: 5

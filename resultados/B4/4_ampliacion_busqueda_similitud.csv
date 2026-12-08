@@ -1,0 +1,5 @@
+Espacio,Misma clase en las 5 vecinas (todas),Consultas malignas,Consultas normales/benignas
+R1 — píxeles,67.2 %,57.1 %,70.9 %
+R2 — SIFT + BoVW,74.9 %,49.5 %,84.2 %
+R3 — ResNet-18 ImageNet,75.1 %,57.1 %,81.8 %
+R3c — sin preentrenar,71.3 %,55.2 %,77.2 %

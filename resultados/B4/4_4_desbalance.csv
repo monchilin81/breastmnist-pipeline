@@ -1,0 +1,37 @@
+Representación,Clasificador,Escenario,Condición,class_weight,Accuracy,F1 macro,Sensibilidad,Especificidad,AUC,Accuracy en sus datos de entrenamiento,% vectores soporte en el límite C (SVM),% malignas (entrenamiento),% malignas (evaluación),Malignas por pliegue de evaluación
+R1 — píxeles + PCA,SVM,entrenamiento,original,ninguno,0.794 ± 0.025,0.717 ± 0.040,0.510 ± 0.080,0.899 ± 0.025,0.795 ± 0.037,0.995 ± 0.003,4.106 ± 0.708,26.9,26.9,29.4
+R1 — píxeles + PCA,SVM,entrenamiento,original,balanced,0.786 ± 0.028,0.711 ± 0.039,0.522 ± 0.078,0.883 ± 0.029,0.793 ± 0.035,0.995 ± 0.003,5.183 ± 1.019,26.9,26.9,29.4
+R1 — píxeles + PCA,SVM,entrenamiento,reducida,ninguno,0.744 ± 0.016,0.481 ± 0.043,0.061 ± 0.045,0.995 ± 0.008,0.673 ± 0.078,1.000 ± 0.001,0.734 ± 0.752,3.6,26.9,29.4
+R1 — píxeles + PCA,SVM,entrenamiento,reducida,balanced,0.745 ± 0.016,0.483 ± 0.046,0.064 ± 0.050,0.997 ± 0.006,0.671 ± 0.077,1.000 ± 0.000,0.230 ± 0.465,3.6,26.9,29.4
+R1 — píxeles + PCA,SVM,todo,reducida,ninguno,0.962 ± 0.006,0.520 ± 0.078,0.044 ± 0.113,0.997 ± 0.006,0.642 ± 0.109,1.000 ± 0.001,0.841 ± 0.670,3.6,3.6,3.0
+R1 — píxeles + PCA,SVM,todo,reducida,balanced,0.962 ± 0.006,0.520 ± 0.078,0.044 ± 0.113,0.997 ± 0.006,0.649 ± 0.109,1.000 ± 0.000,0.824 ± 0.996,3.6,3.6,3.0
+R1 — píxeles + PCA,Random Forest,entrenamiento,original,ninguno,0.749 ± 0.009,0.497 ± 0.031,0.077 ± 0.034,0.997 ± 0.006,0.770 ± 0.042,0.852 ± 0.007,—,26.9,26.9,29.4
+R1 — píxeles + PCA,Random Forest,entrenamiento,original,balanced,0.769 ± 0.029,0.701 ± 0.033,0.549 ± 0.068,0.850 ± 0.040,0.777 ± 0.036,0.978 ± 0.007,—,26.9,26.9,29.4
+R1 — píxeles + PCA,Random Forest,entrenamiento,reducida,ninguno,0.731 ± 0.004,0.422 ± 0.001,0.000 ± 0.000,1.000 ± 0.000,0.586 ± 0.059,0.964 ± 0.000,—,3.6,26.9,29.4
+R1 — píxeles + PCA,Random Forest,entrenamiento,reducida,balanced,0.741 ± 0.019,0.493 ± 0.056,0.082 ± 0.065,0.984 ± 0.011,0.651 ± 0.064,0.995 ± 0.004,—,3.6,26.9,29.4
+R1 — píxeles + PCA,Random Forest,todo,reducida,ninguno,0.964 ± 0.000,0.491 ± 0.000,0.000 ± 0.000,1.000 ± 0.000,0.617 ± 0.155,0.964 ± 0.000,—,3.6,3.6,3.0
+R1 — píxeles + PCA,Random Forest,todo,reducida,balanced,0.950 ± 0.016,0.532 ± 0.093,0.067 ± 0.133,0.983 ± 0.014,0.628 ± 0.161,0.994 ± 0.004,—,3.6,3.6,3.0
+R2 — SIFT denso + BoVW (k = 128),SVM,entrenamiento,original,ninguno,0.823 ± 0.029,0.727 ± 0.051,0.431 ± 0.081,0.967 ± 0.019,0.837 ± 0.040,0.940 ± 0.009,39.068 ± 1.388,26.9,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),SVM,entrenamiento,original,balanced,0.814 ± 0.032,0.760 ± 0.049,0.642 ± 0.111,0.877 ± 0.027,0.843 ± 0.031,0.969 ± 0.009,45.167 ± 2.298,26.9,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),SVM,entrenamiento,reducida,ninguno,0.731 ± 0.004,0.422 ± 0.001,0.000 ± 0.000,1.000 ± 0.000,0.748 ± 0.039,0.967 ± 0.004,8.694 ± 0.764,3.6,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),SVM,entrenamiento,reducida,balanced,0.734 ± 0.005,0.436 ± 0.017,0.014 ± 0.017,1.000 ± 0.000,0.752 ± 0.039,1.000 ± 0.000,11.693 ± 3.343,3.6,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),SVM,todo,reducida,ninguno,0.964 ± 0.000,0.491 ± 0.000,0.000 ± 0.000,1.000 ± 0.000,0.723 ± 0.155,0.968 ± 0.005,8.933 ± 1.023,3.6,3.6,3.0
+R2 — SIFT denso + BoVW (k = 128),SVM,todo,reducida,balanced,0.964 ± 0.000,0.491 ± 0.000,0.000 ± 0.000,1.000 ± 0.000,0.722 ± 0.160,1.000 ± 0.000,12.464 ± 4.398,3.6,3.6,3.0
+R2 — SIFT denso + BoVW (k = 128),Random Forest,entrenamiento,original,ninguno,0.808 ± 0.024,0.689 ± 0.047,0.361 ± 0.083,0.972 ± 0.015,0.843 ± 0.024,1.000 ± 0.000,—,26.9,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),Random Forest,entrenamiento,original,balanced,0.824 ± 0.023,0.765 ± 0.037,0.606 ± 0.084,0.905 ± 0.017,0.847 ± 0.026,1.000 ± 0.000,—,26.9,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),Random Forest,entrenamiento,reducida,ninguno,0.731 ± 0.004,0.422 ± 0.001,0.000 ± 0.000,1.000 ± 0.000,0.715 ± 0.063,1.000 ± 0.000,—,3.6,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),Random Forest,entrenamiento,reducida,balanced,0.736 ± 0.008,0.443 ± 0.029,0.020 ± 0.030,1.000 ± 0.000,0.751 ± 0.048,1.000 ± 0.000,—,3.6,26.9,29.4
+R2 — SIFT denso + BoVW (k = 128),Random Forest,todo,reducida,ninguno,0.964 ± 0.000,0.491 ± 0.000,0.000 ± 0.000,1.000 ± 0.000,0.690 ± 0.169,1.000 ± 0.000,—,3.6,3.6,3.0
+R2 — SIFT denso + BoVW (k = 128),Random Forest,todo,reducida,balanced,0.962 ± 0.006,0.490 ± 0.002,0.000 ± 0.000,0.998 ± 0.006,0.755 ± 0.135,1.000 ± 0.000,—,3.6,3.6,3.0
+R3 — ResNet-18 ImageNet,SVM,entrenamiento,original,ninguno,0.858 ± 0.031,0.804 ± 0.048,0.628 ± 0.097,0.942 ± 0.017,0.873 ± 0.033,1.000 ± 0.000,0.000 ± 0.000,26.9,26.9,29.4
+R3 — ResNet-18 ImageNet,SVM,entrenamiento,original,balanced,0.858 ± 0.031,0.804 ± 0.048,0.628 ± 0.097,0.942 ± 0.017,0.873 ± 0.033,1.000 ± 0.000,0.000 ± 0.000,26.9,26.9,29.4
+R3 — ResNet-18 ImageNet,SVM,entrenamiento,reducida,ninguno,0.738 ± 0.009,0.450 ± 0.030,0.027 ± 0.031,1.000 ± 0.000,0.793 ± 0.041,1.000 ± 0.000,0.000 ± 0.000,3.6,26.9,29.4
+R3 — ResNet-18 ImageNet,SVM,entrenamiento,reducida,balanced,0.738 ± 0.009,0.450 ± 0.030,0.027 ± 0.031,1.000 ± 0.000,0.793 ± 0.041,1.000 ± 0.000,0.000 ± 0.000,3.6,26.9,29.4
+R3 — ResNet-18 ImageNet,SVM,todo,reducida,ninguno,0.963 ± 0.005,0.507 ± 0.063,0.022 ± 0.083,0.998 ± 0.004,0.849 ± 0.106,1.000 ± 0.000,0.000 ± 0.000,3.6,3.6,3.0
+R3 — ResNet-18 ImageNet,SVM,todo,reducida,balanced,0.963 ± 0.005,0.507 ± 0.063,0.022 ± 0.083,0.998 ± 0.004,0.849 ± 0.106,1.000 ± 0.000,0.000 ± 0.000,3.6,3.6,3.0
+R3 — ResNet-18 ImageNet,Random Forest,entrenamiento,original,ninguno,0.819 ± 0.030,0.711 ± 0.056,0.393 ± 0.088,0.976 ± 0.019,0.835 ± 0.036,0.911 ± 0.006,—,26.9,26.9,29.4
+R3 — ResNet-18 ImageNet,Random Forest,entrenamiento,original,balanced,0.823 ± 0.030,0.772 ± 0.039,0.657 ± 0.078,0.884 ± 0.029,0.839 ± 0.033,0.956 ± 0.006,—,26.9,26.9,29.4
+R3 — ResNet-18 ImageNet,Random Forest,entrenamiento,reducida,ninguno,0.731 ± 0.004,0.422 ± 0.001,0.000 ± 0.000,1.000 ± 0.000,0.787 ± 0.057,0.964 ± 0.000,—,3.6,26.9,29.4
+R3 — ResNet-18 ImageNet,Random Forest,entrenamiento,reducida,balanced,0.767 ± 0.025,0.567 ± 0.073,0.170 ± 0.090,0.987 ± 0.014,0.799 ± 0.044,0.995 ± 0.005,—,3.6,26.9,29.4
+R3 — ResNet-18 ImageNet,Random Forest,todo,reducida,ninguno,0.964 ± 0.000,0.491 ± 0.000,0.000 ± 0.000,1.000 ± 0.000,0.827 ± 0.119,0.964 ± 0.000,—,3.6,3.6,3.0
+R3 — ResNet-18 ImageNet,Random Forest,todo,reducida,balanced,0.959 ± 0.011,0.602 ± 0.114,0.200 ± 0.204,0.987 ± 0.010,0.839 ± 0.100,0.994 ± 0.003,—,3.6,3.6,3.0

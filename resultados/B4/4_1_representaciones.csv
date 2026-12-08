@@ -1,0 +1,5 @@
+Representación,Dimensión de entrada,Dimensión al clasificador,Cómo se obtiene,"Extracción (ms/imagen, CPU)"
+R1 — píxeles + PCA,784,"20, 50 o 100 (PCA, elegido por CV)",imagen aplanada (28 × 28) con la normalización global del B1 → PCA dentro del pipeline,"< 0,01"
+R2 — SIFT denso + BoVW (k = 128),25088,128,"×4 → 112 px (bicúbica), SIFT en rejilla de paso 8 (196 × 128) → k-means 128 → histograma",1.09
+R3 — ResNet-18 ImageNet,512,512,gris ×3 canales → 224 px (bilineal) → normalización ImageNet → hook en avgpool,12.3
+R3c — ResNet-18 sin preentrenar (control),512,512,igual que R3 con pesos aleatorios (una red por semilla),12.3
