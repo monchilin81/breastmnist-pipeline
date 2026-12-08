@@ -3,7 +3,7 @@
 ## 1. Identificación
 - Nombre del sistema: clasificador de malignidad en ecografía de mama (ResNet-18 fine-tuned) · Versión: 1 (proyecto)
 - Grupo / autores: Grupo 4 — Lucas Lausín Suárez, Candela Bordas de la Chica, Damián Vidal Castañer
-- Fecha: diciembre de 2026 · Commit / hash del código: rama `bloque6`, a partir de ea6e32f (se actualiza con el commit del B6)
+- Fecha: diciembre de 2026 · Commit / hash del código: rama `entrega`, ejecutada sobre el commit 07b805d
 
 ## 2. Uso previsto
 - 2.1 Qué hace: da la probabilidad de que una ecografía de mama de 28 × 28 px muestre una lesión maligna.
