@@ -1,4 +1,4 @@
-# Versiones exactas del entorno del proyecto en macOS (Apple Silicon, Python 3.11.15), 27 nov 2026.
+# Versiones exactas del entorno del proyecto en macOS (Apple Silicon, Python 3.11.15), 27 nov 2026. Comprobado el 11 dic 2026: sin cambios.
 # Generado con: uv pip freeze. En Windows usar entorno_windows.txt.
 # Instalar: pip install -r entorno.txt
 anyio==4.16.0
