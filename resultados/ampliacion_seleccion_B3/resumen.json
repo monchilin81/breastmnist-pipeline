@@ -1,6 +1,6 @@
 {
  "dice_loo_global": 0.4996,
- "desv_loo_global": 0.224,
+ "desv_loo_global": 0.2164,
  "hd95_loo_global": 33.02,
  "veces_elegida_la_config_del_B3": 15,
  "config_del_B3": "Snake (contorno activo) | inicio=centro40, iteraciones=100"

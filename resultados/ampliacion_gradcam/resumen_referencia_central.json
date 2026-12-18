@@ -1,0 +1,16 @@
+{
+ "n_mapas_medios": 103,
+ "mapa medio de test": {
+  "mediana_referencia": 0.1225640746801776,
+  "supera_en": 14,
+  "de": 14,
+  "p_signo": 6.103515625e-05
+ },
+ "lesiones de las otras gold": {
+  "mediana_referencia": 0.22133459150791168,
+  "supera_en": 7,
+  "de": 14,
+  "p_signo": 0.604736328125
+ },
+ "mediana_propia": 0.22283245623111725
+}
