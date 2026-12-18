@@ -30,6 +30,13 @@ Clase positiva = **maligno** (etiqueta 0 en MedMNIST → se invierten las etique
 2. `python 00_check_entorno.py` (todo debe salir OK).
 3. Ejecutar los cuadernos (los `main`) en orden: B1 → B2 → B3 → B4 → B5 → B6. `src/`, `utils/` y `data/` solo contienen las funciones que importan. El B6 necesita el modelo fine-tuned que guarda el B2.
    El B3 usa la versión de 128 px de BreastMNIST (`size=128`, se descarga sola la primera vez) y las máscaras de `anotaciones/`; sin ellas se ejecuta igual, pero marca como provisional lo que depende del gold.
+4. Después, los cuadernos de ampliación que responden a lo pedido en la defensa (necesitan los resultados y el modelo de los seis anteriores):
+   - `Ampliacion_seleccion_B3`: elección del método clásico del B3 dejando fuera cada imagen gold (*leave-one-out*) (segundos).
+   - `Ampliacion_particiones`: cinco repartos nuevos al azar y cinco agrupando casi gemelas (unos 2 min).
+   - `Ampliacion_prevalencia`: VPP y rellamadas a las prevalencias publicadas (segundos).
+   - `Ampliacion_gradcam`: Grad-CAM de la clase predicha y su concentración sobre la lesión en las 15 gold (segundos).
+   - `Ampliacion_psnr`: desviación entre imágenes de la tabla de PSNR del B1 (segundos).
+   - `Figuras_memoria`: vuelve a dibujar con letra legible, con los mismos datos, tres figuras de la memoria (unos 18 min, porque reentrena las GAN del B5 para sacar sus curvas).
 
 ## Reglas que cumple todo el código
 

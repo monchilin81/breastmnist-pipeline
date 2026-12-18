@@ -1,0 +1,13 @@
+umbral,valor,escenario,prevalencia,sensibilidad,especificidad,VPP,VPN,por 10.000: cánceres detectados,por 10.000: cánceres que se escapan,por 10.000: falsas alarmas,rellamadas (%)
+"Por defecto (0,5)",0.5,"diagnóstico (BCSC, 34,7 ‰)",0.0347,0.7619,0.8947,0.2065,0.9905,264.4,82.6,1016.1,12.8
+"Por defecto (0,5)",0.5,"diagnóstico con bulto palpable (BCSC, 64,5 ‰)",0.0645,0.7619,0.8947,0.3329,0.982,491.4,153.6,984.7,14.8
+"Por defecto (0,5)",0.5,"cribado España 2023 (4,63 ‰)",0.00463,0.7619,0.8947,0.0326,0.9988,35.3,11.0,1047.8,10.8
+"Por defecto (0,5)",0.5,"cribado España 2023, ronda inicial (6,06 ‰)",0.00606,0.7619,0.8947,0.0423,0.9984,46.2,14.4,1046.3,10.9
+"Clínico: el más alto con sensibilidad ≥ 0,90 en val",0.1943,"diagnóstico (BCSC, 34,7 ‰)",0.0347,0.8571,0.7807,0.1232,0.9935,297.4,49.6,2116.9,24.1
+"Clínico: el más alto con sensibilidad ≥ 0,90 en val",0.1943,"diagnóstico con bulto palpable (BCSC, 64,5 ‰)",0.0645,0.8571,0.7807,0.2123,0.9875,552.9,92.1,2051.5,26.0
+"Clínico: el más alto con sensibilidad ≥ 0,90 en val",0.1943,"cribado España 2023 (4,63 ‰)",0.00463,0.8571,0.7807,0.0179,0.9991,39.7,6.6,2182.8,22.2
+"Clínico: el más alto con sensibilidad ≥ 0,90 en val",0.1943,"cribado España 2023, ronda inicial (6,06 ‰)",0.00606,0.8571,0.7807,0.0233,0.9989,51.9,8.7,2179.7,22.3
+"Comparación: el más bajo con especificidad ≥ 0,97 en val (3 % de rellamadas)",0.5939,"diagnóstico (BCSC, 34,7 ‰)",0.0347,0.7381,0.9123,0.2322,0.9898,256.1,90.9,846.8,11.0
+"Comparación: el más bajo con especificidad ≥ 0,97 en val (3 % de rellamadas)",0.5939,"diagnóstico con bulto palpable (BCSC, 64,5 ‰)",0.0645,0.7381,0.9123,0.3671,0.9806,476.1,168.9,820.6,13.0
+"Comparación: el más bajo con especificidad ≥ 0,97 en val (3 % de rellamadas)",0.5939,"cribado España 2023 (4,63 ‰)",0.00463,0.7381,0.9123,0.0377,0.9987,34.2,12.1,873.1,9.1
+"Comparación: el más bajo con especificidad ≥ 0,97 en val (3 % de rellamadas)",0.5939,"cribado España 2023, ronda inicial (6,06 ‰)",0.00606,0.7381,0.9123,0.0488,0.9983,44.7,15.9,871.9,9.2

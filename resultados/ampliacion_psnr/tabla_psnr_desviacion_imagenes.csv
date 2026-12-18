@@ -1,0 +1,5 @@
+ruido,sin_filtrar,media,gaussiano,mediana
+sin_ruido,∞ (idéntica),28.48 ± 1.77 (semillas ± 0.0),31.1 ± 1.74 (semillas ± 0.0),30.18 ± 1.86 (semillas ± 0.0)
+gaussiano,20.43 ± 0.34 (semillas ± 0.04),25.75 ± 0.96 (semillas ± 0.05),26.35 ± 0.67 (semillas ± 0.06),25.05 ± 0.76 (semillas ± 0.01)
+sal_pimienta,18.09 ± 0.62 (semillas ± 0.22),24.38 ± 0.72 (semillas ± 0.16),24.55 ± 0.58 (semillas ± 0.19),29.48 ± 1.77 (semillas ± 0.04)
+speckle,21.53 ± 1.98 (semillas ± 0.05),26.34 ± 1.62 (semillas ± 0.02),27.17 ± 1.68 (semillas ± 0.03),25.68 ± 1.6 (semillas ± 0.03)

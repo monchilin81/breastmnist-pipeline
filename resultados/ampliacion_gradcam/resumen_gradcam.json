@@ -1,0 +1,17 @@
+{
+ "n_gold": 15,
+ "mapas_maligno_nulos": 1,
+ "aciertos_umbral_clinico": 14,
+ "area_lesion_mediana": 0.1771240234375,
+ "fraccion_dentro_mediana": 0.22283245623111725,
+ "fraccion_dentro_min_max": [
+  0.08580876886844635,
+  0.3853713870048523
+ ],
+ "concentracion_mediana": 1.3077571228015328,
+ "concentracion_mayor_que_1": 13,
+ "maximo_dentro": 8,
+ "n_mapas_validos": 14,
+ "p_signo": 0.00091552734375,
+ "p_wilcoxon": 0.0001220703125
+}
